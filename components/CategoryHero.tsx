@@ -37,7 +37,7 @@ function CategoryHero({
             </h1>
           </Reveal>
           <Reveal delay={0.4}>
-            <p className="ml-auto mt-6 max-w-xl text-base leading-7 text-ap-paper/90 md:text-lg md:leading-8">
+            <p className="ml-auto mt-6 max-w-xl text-base leading-7 text-ap-paper/90 xl:text-lg xl:leading-8">
               {description}
             </p>
           </Reveal>

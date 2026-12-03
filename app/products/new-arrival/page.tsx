@@ -72,10 +72,10 @@ function NewArrivalPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Vừa về cửa hàng' : 'Just arrived'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Hộp quà và đồ sơn mài mới về, kịp cho mùa lễ hội và những dịp đặc biệt.'
                   : 'Fresh gift boxes and lacquerware, just in time for the festive season and special occasions.'}
@@ -106,10 +106,10 @@ function NewArrivalPage() {
 
           <Reveal>
             <div className="mt-24 max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Vẽ tay từng chi tiết' : 'Painted by hand'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Hoa văn vẽ tay trên nền sơn mài, đẹp khi trưng bày và ý nghĩa khi làm quà.'
                   : 'Hand-painted patterns on lacquer, lovely on display and meaningful as a gift.'}

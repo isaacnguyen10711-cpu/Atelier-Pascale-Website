@@ -71,10 +71,10 @@ function JewelryPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Sắc màu chuyển động' : 'Colour in motion'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Hạt bọc lụa và những hình khối được đánh bóng mang sắc màu sống động, chất liệu mềm mại và nét riêng vào phong cách hằng ngày.'
                   : 'Silk-wrapped beads and polished shapes add bright colour, soft texture and a bit of flair to everyday outfits.'}
@@ -128,10 +128,10 @@ function JewelryPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Chi tiết tạo hình' : 'Sculptural details'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Mắt xích nổi bật, đường nét uốn cong và sắc độ tự nhiên tạo nhịp điệu cùng cá tính riêng cho mỗi món trang sức.'
                   : 'Bold links, curved shapes and natural variations in tone give each piece its own rhythm and character.'}

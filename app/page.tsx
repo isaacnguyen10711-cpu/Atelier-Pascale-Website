@@ -108,7 +108,7 @@ function HomePage() {
   const language = pathname?.split('/')[1] === 'vi' ? 'vi' : 'en'
   const text = homepageTranslations[language]
   const prefix = language === 'vi' ? '/vi' : ''
-  const titleClassName = 'font-sans text-3xl font-normal leading-snug md:text-4xl'
+  const titleClassName = 'font-sans text-3xl font-normal leading-snug xl:text-4xl'
 
   return (
     <main lang={language}>
@@ -128,7 +128,7 @@ function HomePage() {
               <span className="block pr-16 md:pr-24 xl:pr-32">Atelier</span>
               <span className="mt-2 block">Pascale</span>
             </h1>
-            <p className="ml-auto mt-6 max-w-md text-base leading-7 text-ap-paper/90 md:text-lg">
+            <p className="ml-auto mt-6 max-w-md text-base leading-7 text-ap-paper/90 xl:text-lg">
               {text.heroDescription}
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-end gap-5">
@@ -172,7 +172,7 @@ function HomePage() {
             </div>
             <div className="md:col-span-5 md:pl-4">
               <h2 className={titleClassName}>{text.newArrivals}</h2>
-              <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {text.newArrivalsDescription}
               </p>
               <Link
@@ -245,7 +245,7 @@ function HomePage() {
           <div className="mx-auto mb-10 max-w-[76rem]">
             <div className="max-w-lg">
               <h2 className={titleClassName}>{text.art}</h2>
-              <p className="mt-5 text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {text.artDescription}
               </p>
               <Link
@@ -293,7 +293,7 @@ function HomePage() {
             <div className="flex items-center px-7 py-14 md:px-14 md:order-2 xl:px-20">
               <div>
                 <h2 className={titleClassName}>{text.storyTitle}</h2>
-                <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+                <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                   {text.storyDescription}
                 </p>
                 <Link

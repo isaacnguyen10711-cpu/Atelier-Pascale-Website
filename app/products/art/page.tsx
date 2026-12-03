@@ -72,10 +72,10 @@ function ArtPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Nghệ thuật cho không gian sống' : 'Art for thoughtfully arranged rooms'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Tranh phong cảnh, tranh hoa lá và tác phẩm sơn mài được chọn lọc để mang chiều sâu, màu sắc và điểm nhấn vào không gian.'
                   : 'Landscapes, botanical works and lacquer pieces that add depth and colour and give a room a clear focal point.'}
@@ -127,10 +127,10 @@ function ArtPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Tác phẩm sơn mài truyền thống' : 'Traditional lacquer works'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Kỹ thuật sơn mài truyền thống mang đến bề mặt phong phú, chi tiết tinh tế và nét đẹp biến đổi theo ánh sáng cho những hình ảnh hoa lá.'
                   : 'Traditional lacquer techniques give these flowers and leaves a deep surface and fine detail, and they look different as the light changes.'}

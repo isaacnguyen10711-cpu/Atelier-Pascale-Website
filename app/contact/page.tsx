@@ -23,10 +23,10 @@ function ContactPage() {
 
           <div className="md:col-span-7">
             <Reveal>
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Bắt đầu cuộc trò chuyện' : 'Start a conversation'}
               </h2>
-              <p className="mt-5 max-w-lg text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-lg text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Hãy cho chúng tôi biết món đồ bạn quan tâm, chúng tôi sẽ giúp bạn tìm hiểu thêm.'
                   : "Tell us what caught your eye and we'll help with the details."}

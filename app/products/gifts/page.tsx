@@ -85,10 +85,10 @@ function GiftsPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Trao gửi sự quan tâm' : 'Thoughtful gestures'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Những món quà mang dấu ấn riêng dành cho dịp lễ, chủ nhà, dấu mốc đáng nhớ và cả những khoảnh khắc nhỏ trong cuộc sống.'
                   : 'Personal gifts for celebrations, hosts and milestones, and for small moments worth remembering.'}
@@ -118,10 +118,10 @@ function GiftsPage() {
 
           <Reveal>
             <div className="mt-24 max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese ? 'Kỷ vật mang nét riêng' : 'Keepsakes with character'}
               </h2>
-              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
+              <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {isVietnamese
                   ? 'Đồ sơn mài và đồ trang trí giàu cảm xúc, mang màu sắc, nét thủ công và cá tính vào mỗi món quà.'
                   : 'Expressive lacquerware and decorative pieces that give a gift colour, craftsmanship and some personality.'}
