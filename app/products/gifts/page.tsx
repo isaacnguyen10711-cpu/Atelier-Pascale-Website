@@ -81,7 +81,7 @@ function GiftsPage() {
         imagePosition="object-[center_70%]"
       />
 
-      <section className="bg-ap-paper px-5 py-20 text-ap-ink sm:px-8 md:py-28 lg:px-12">
+      <section className="bg-ap-paper px-5 py-20 text-ap-ink md:px-8 md:py-28 xl:px-12">
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
@@ -159,7 +159,7 @@ function GiftsPage() {
             </div>
           </div>
 
-          <div className="mt-14 flex flex-col gap-6 border-t border-ap-ink/25 pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-14 flex flex-col gap-6 border-t border-ap-ink/25 pt-6 md:flex-row md:items-center md:justify-between">
             <p className="max-w-2xl text-base leading-7 text-ap-ink/70">
               {isVietnamese
                 ? 'Tìm một món quà mang dấu ấn riêng cho dịp kỷ niệm, lời cảm ơn chân thành hoặc sự quan tâm mỗi ngày.'

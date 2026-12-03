@@ -29,10 +29,10 @@ function CategoryHero({
       />
       <div className="absolute inset-0 bg-ap-ink/55" />
 
-      <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-20 sm:px-8 lg:px-12">
+      <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-20 md:px-8 xl:px-12">
         <div className="ml-auto max-w-3xl text-right">
           <Reveal>
-            <h1 className="font-sans text-4xl font-normal leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-sans text-4xl font-normal leading-tight md:text-5xl xl:text-6xl">
               {title}
             </h1>
           </Reveal>

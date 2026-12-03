@@ -33,7 +33,7 @@ function Footer() {
   return (
     <footer
       lang={language}
-      className="bg-ap-beige px-5 py-12 text-ap-ink sm:px-8 md:py-16 lg:px-12"
+      className="bg-ap-beige px-5 py-12 text-ap-ink md:px-8 md:py-16 xl:px-12"
     >
       <div className="mx-auto max-w-[76rem]">
         <div className="grid gap-12 md:grid-cols-[7fr_5fr] md:items-end">
@@ -72,7 +72,7 @@ function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-ap-ink/18 pt-5 text-xs text-ap-ink/55 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-2 border-t border-ap-ink/18 pt-5 text-xs text-ap-ink/55 md:flex-row md:items-center md:justify-between">
           <p>© 2026 Atelier Pascale. {text.rights}</p>
           <p>{text.designedBy}</p>
         </div>

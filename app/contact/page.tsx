@@ -13,10 +13,10 @@ function ContactPage() {
 
   return (
     <main lang={language} className="bg-ap-paper text-ap-ink">
-      <section className="px-5 pb-20 pt-36 sm:px-8 md:pb-24 md:pt-32 lg:px-12">
+      <section className="px-5 pb-20 pt-36 md:px-8 md:pb-24 md:pt-32 xl:px-12">
         <div className="mx-auto grid min-h-[calc(100dvh-16rem)] max-w-[76rem] gap-16 md:grid-cols-12 md:items-center md:gap-12">
           <Reveal className="md:col-span-5">
-            <h1 className="font-sans text-4xl font-normal leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-sans text-4xl font-normal leading-tight md:text-5xl xl:text-6xl">
               {isVietnamese ? 'Liên hệ' : 'Contact us'}
             </h1>
           </Reveal>
@@ -43,7 +43,7 @@ function ContactPage() {
                     ? 'Để kiểm tra tình trạng còn hàng, tìm hiểu chất liệu hoặc được tư vấn lựa chọn, hãy gọi điện hoặc nhắn tin cho chúng tôi trên Facebook.'
                     : 'For availability, materials or help choosing a piece, call us or send a message on Facebook.'}
                 </p>
-                <div className="mt-5 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-7">
+                <div className="mt-5 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-7">
                   <a
                     href="tel:+84913008959"
                     className="text-base font-semibold underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"

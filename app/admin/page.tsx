@@ -11,9 +11,9 @@ async function AdminPage() {
     return (
       <main className="bg-ap-paper text-ap-ink">
         {/* Fill the whole screen so the footer stays below the fold */}
-        <section className="flex min-h-[100dvh] items-center px-5 pb-20 pt-32 sm:px-8 lg:px-12">
+        <section className="flex min-h-[100dvh] items-center px-5 pb-20 pt-32 md:px-8 xl:px-12">
           <div className="mx-auto grid w-full max-w-[76rem] gap-10 md:grid-cols-12 md:items-center md:gap-12">
-            <h1 className="font-sans text-4xl font-normal leading-tight sm:text-5xl lg:text-6xl md:col-span-5">
+            <h1 className="font-sans text-4xl font-normal leading-tight md:text-5xl xl:text-6xl md:col-span-5">
               Admin
             </h1>
 

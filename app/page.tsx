@@ -122,10 +122,10 @@ function HomePage() {
         />
         <div className="absolute inset-0 bg-ap-ink/55" />
 
-        <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-50 sm:px-8 md:pb-32 lg:px-12 lg:pb-36">
+        <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-50 md:px-8 md:pb-32 xl:px-12 xl:pb-36">
           <div className="ml-auto max-w-2xl text-right">
-            <h1 className="font-title text-7xl text-ap-paper sm:text-8xl lg:text-9xl">
-              <span className="block pr-16 md:pr-24 lg:pr-32">Atelier</span>
+            <h1 className="font-title text-7xl text-ap-paper md:text-8xl xl:text-9xl">
+              <span className="block pr-16 md:pr-24 xl:pr-32">Atelier</span>
               <span className="mt-2 block">Pascale</span>
             </h1>
             <p className="ml-auto mt-6 max-w-md text-base leading-7 text-ap-paper/90 md:text-lg">
@@ -150,7 +150,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="bg-ap-paper px-5 py-10 text-ap-ink sm:px-8 md:py-16 lg:px-12">
+      <section className="bg-ap-paper px-5 py-10 text-ap-ink md:px-8 md:py-16 xl:px-12">
         <Reveal>
           <div className="mx-auto max-w-[76rem]">
             <p className={`max-w-4xl text-balance ${titleClassName}`}>{text.introduction}</p>
@@ -158,7 +158,7 @@ function HomePage() {
         </Reveal>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-24 text-ap-ink sm:px-8 md:pb-32 lg:px-12">
+      <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-14">
             <div className="md:col-span-7">
@@ -193,7 +193,7 @@ function HomePage() {
 
       <section
         id="categories"
-        className="bg-ap-paper px-5 pb-24 text-ap-ink sm:px-8 md:pb-32 lg:px-12"
+        className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12"
       >
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
@@ -240,7 +240,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-24 text-ap-ink sm:px-8 md:pb-32 lg:px-12">
+      <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
         <Reveal>
           <div className="mx-auto mb-10 max-w-[76rem]">
             <div className="max-w-lg">
@@ -282,7 +282,7 @@ function HomePage() {
         </Reveal>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-24 text-ap-ink sm:px-8 md:pb-32 lg:px-12">
+      <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] overflow-hidden bg-ap-muted md:grid-cols-2">
             <Image
@@ -290,7 +290,7 @@ function HomePage() {
               alt={text.images.about}
               className="h-full min-h-[28rem] w-full object-cover order-1"
             />
-            <div className="flex items-center px-7 py-14 sm:px-10 md:px-14 md:order-2 lg:px-20">
+            <div className="flex items-center px-7 py-14 md:px-14 md:order-2 xl:px-20">
               <div>
                 <h2 className={titleClassName}>{text.storyTitle}</h2>
                 <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 md:text-lg md:leading-8">
