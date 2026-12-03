@@ -72,7 +72,7 @@ function ArtPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-[26px] font-normal leading-snug md:text-3xl xl:text-4xl">
                 {isVietnamese ? 'Nghệ thuật cho không gian sống' : 'Art for thoughtfully arranged rooms'}
               </h2>
               <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
@@ -127,7 +127,7 @@ function ArtPage() {
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
             <div className="max-w-2xl">
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-[26px] font-normal leading-snug md:text-3xl xl:text-4xl">
                 {isVietnamese ? 'Tác phẩm sơn mài truyền thống' : 'Traditional lacquer works'}
               </h2>
               <p className="mt-5 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
