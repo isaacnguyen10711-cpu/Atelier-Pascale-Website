@@ -165,7 +165,7 @@ function ArtPage() {
           </div>
 
           <div className="mt-14 flex flex-col gap-6 border-t border-ap-ink/25 pt-6 md:flex-row md:items-center md:justify-between">
-            <p className="max-w-2xl text-base leading-7 text-ap-ink/70">
+            <p className="max-w-2xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
               {isVietnamese
                 ? 'Liên hệ với chúng tôi để tìm hiểu các tác phẩm hiện có, kích thước và lựa chọn phù hợp với không gian của bạn.'
                 : 'Ask us about available works, dimensions and finding the right piece for your space.'}

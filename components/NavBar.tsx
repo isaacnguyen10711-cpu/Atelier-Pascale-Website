@@ -66,7 +66,7 @@ function NavBar() {
       <div className="mx-auto flex h-[72px] max-w-[76rem] items-center justify-between px-5 md:px-8 xl:px-12">
         <Link
           href={language === 'vi' ? '/vi/' : '/'}
-          className={`text-4xl font-extrabold font-title tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 ${usesLightNavigation ? 'focus-visible:outline-ap-ink' : 'focus-visible:outline-white'}`}
+          className={`text-3xl font-extrabold md:text-4xl font-title tracking-wide focus-visible:outline-2 focus-visible:outline-offset-4 ${usesLightNavigation ? 'focus-visible:outline-ap-ink' : 'focus-visible:outline-white'}`}
         >
           Atelier Pascale
         </Link>
@@ -87,7 +87,7 @@ function NavBar() {
           <div
             role="group"
             aria-label={language === 'vi' ? 'Ngôn ngữ' : 'Language'}
-            className="flex items-center gap-2 text-sm"
+            className="flex items-center gap-2 text-sm xl:text-base"
           >
             <Link
               href={englishPath}
@@ -137,7 +137,7 @@ function NavBar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMenuOpen(false)}
-                className="text-xl font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                className="text-xl font-medium text-white md:text-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 {link.label}
               </Link>

@@ -108,7 +108,7 @@ function HomePage() {
   const language = pathname?.split('/')[1] === 'vi' ? 'vi' : 'en'
   const text = homepageTranslations[language]
   const prefix = language === 'vi' ? '/vi' : ''
-  const titleClassName = 'font-sans text-3xl font-normal leading-snug xl:text-4xl'
+  const titleClassName = 'font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl'
 
   return (
     <main lang={language}>
@@ -134,14 +134,14 @@ function HomePage() {
             <div className="mt-8 flex flex-wrap items-center justify-end gap-5">
               <Link
                 href={`${prefix}/products/new-arrival`}
-                className="inline-flex items-center gap-3 bg-ap-paper px-6 py-4 text-sm font-semibold text-ap-ink transition duration-300 hover:-translate-y-px hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-paper active:translate-y-px"
+                className="inline-flex items-center gap-3 bg-ap-paper px-6 py-4 text-sm xl:text-base font-semibold text-ap-ink transition duration-300 hover:-translate-y-px hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-paper active:translate-y-px"
               >
                 {text.viewNewArrivals}
                 <ArrowRight aria-hidden="true" className="h-4 w-4" strokeWidth={2} />
               </Link>
               <Link
                 href={`${prefix}/about`}
-                className="text-sm font-semibold text-ap-paper underline decoration-ap-paper/45 underline-offset-8 transition hover:decoration-ap-paper focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-paper"
+                className="text-sm xl:text-base font-semibold text-ap-paper underline decoration-ap-paper/45 underline-offset-8 transition hover:decoration-ap-paper focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-paper"
               >
                 {text.ourStory}
               </Link>
@@ -177,7 +177,7 @@ function HomePage() {
               </p>
               <Link
                 href={`${prefix}/products/new-arrival`}
-                className="group mt-8 inline-flex items-center gap-3 text-base font-semibold"
+                className="group mt-8 inline-flex items-center gap-3 text-base font-semibold xl:text-lg"
               >
                 {text.exploreNewArrivals}
                 <ArrowRight
@@ -218,10 +218,10 @@ function HomePage() {
                     <div className="absolute bottom-0 p-6 text-ap-paper md:p-8">
                       <div className="flex items-end justify-between gap-5">
                         <div>
-                          <h3 className="text-3xl font-medium tracking-tight">
+                          <h3 className="text-2xl font-medium tracking-tight xl:text-3xl">
                             {text.categories[index].name}
                           </h3>
-                          <p className="mt-2 max-w-sm text-sm leading-6 text-ap-paper/78">
+                          <p className="mt-2 max-w-sm text-sm xl:text-base leading-6 text-ap-paper/78">
                             {text.categories[index].description}
                           </p>
                         </div>
@@ -250,7 +250,7 @@ function HomePage() {
               </p>
               <Link
                 href={`${prefix}/products/art`}
-                className="group mt-8 inline-flex items-center gap-3 text-base font-semibold"
+                className="group mt-8 inline-flex items-center gap-3 text-base font-semibold xl:text-lg"
               >
                 {text.exploreArt}
                 <ArrowRight
@@ -298,7 +298,7 @@ function HomePage() {
                 </p>
                 <Link
                   href={`${prefix}/about`}
-                  className="group mt-8 inline-flex items-center gap-3 text-base font-semibold"
+                  className="group mt-8 inline-flex items-center gap-3 text-base font-semibold xl:text-lg"
                 >
                   {text.meetAtelier}
                   <ArrowRight

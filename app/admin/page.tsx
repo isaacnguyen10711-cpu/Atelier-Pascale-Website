@@ -18,7 +18,7 @@ async function AdminPage() {
             </h1>
 
             <div className="md:col-span-7">
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                 Sign in to manage the website
               </h2>
               <p className="mt-5 max-w-lg text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
@@ -27,7 +27,7 @@ async function AdminPage() {
 
               <div className="mt-10 border-t border-ap-ink/25 pt-8">
                 <SignInButton />
-                <p className="mt-4 text-sm text-ap-ink/70">Only approved accounts can sign in.</p>
+                <p className="mt-4 text-sm xl:text-base text-ap-ink/70">Only approved accounts can sign in.</p>
               </div>
             </div>
           </div>
@@ -40,7 +40,7 @@ async function AdminPage() {
   return (
     <main className="bg-ap-paper px-5 pb-20 pt-36 text-ap-ink">
       <div className="mx-auto max-w-[76rem]">
-        <h1 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">You're signed in</h1>
+        <h1 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">You're signed in</h1>
         <p className="mt-5 max-w-lg leading-7 text-ap-ink/70">
           To replace a photo, open any product page and hover over the photo you want to change.
         </p>

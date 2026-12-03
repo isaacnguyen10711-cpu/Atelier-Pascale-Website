@@ -23,7 +23,7 @@ function ContactPage() {
 
           <div className="md:col-span-7">
             <Reveal>
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                 {isVietnamese ? 'Bắt đầu cuộc trò chuyện' : 'Start a conversation'}
               </h2>
               <p className="mt-5 max-w-lg text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
@@ -35,10 +35,10 @@ function ContactPage() {
 
             <Reveal>
               <div className="mt-10 border-t border-ap-ink/25 py-7">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold xl:text-xl">
                   {isVietnamese ? 'Tư vấn sản phẩm' : 'Product enquiries'}
                 </h3>
-                <p className="mt-3 max-w-xl text-base leading-7 text-ap-ink/70">
+                <p className="mt-3 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                   {isVietnamese
                     ? 'Để kiểm tra tình trạng còn hàng, tìm hiểu chất liệu hoặc được tư vấn lựa chọn, hãy gọi điện hoặc nhắn tin cho chúng tôi trên Facebook.'
                     : 'For availability, materials or help choosing a piece, call us or send a message on Facebook.'}
@@ -46,7 +46,7 @@ function ContactPage() {
                 <div className="mt-5 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-7">
                   <a
                     href="tel:+84913008959"
-                    className="text-base font-semibold underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
+                    className="text-base font-semibold xl:text-lg underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
                   >
                     +84 913008959
                   </a>
@@ -54,7 +54,7 @@ function ContactPage() {
                     href="https://www.facebook.com/TraditionalLacquer/#"
                     target="_blank"
                     rel="noreferrer"
-                    className="group inline-flex items-center gap-3 text-base font-semibold underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
+                    className="group inline-flex items-center gap-3 text-base font-semibold xl:text-lg underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
                   >
                     {isVietnamese ? 'Nhắn tin qua Facebook' : 'Message us on Facebook'}
                     <ArrowUpRight
@@ -69,17 +69,17 @@ function ContactPage() {
 
             <Reveal>
               <div className="border-t border-ap-ink/25 py-7">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold xl:text-xl">
                   {isVietnamese ? 'Liên hệ qua email' : 'Email enquiries'}
                 </h3>
-                <p className="mt-3 max-w-xl text-base leading-7 text-ap-ink/70">
+                <p className="mt-3 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                   {isVietnamese
                     ? 'Nếu có câu hỏi hoặc cần thông tin chi tiết, hãy liên hệ với chúng tôi qua email.'
                     : 'For general questions or detailed enquiries, contact us by email.'}
                 </p>
                 <a
                   href={`mailto:${emailAddress}`}
-                  className="mt-5 inline-block break-all text-base font-semibold underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
+                  className="mt-5 inline-block break-all text-base font-semibold xl:text-lg underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
                 >
                   {emailAddress}
                 </a>

@@ -145,7 +145,7 @@ function NewArrivalPage() {
           </div>
 
           <div className="mt-14 flex flex-col gap-6 border-t border-ap-ink/25 pt-6 md:flex-row md:items-center md:justify-between">
-            <p className="max-w-2xl text-base leading-7 text-ap-ink/70">
+            <p className="max-w-2xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
               {isVietnamese
                 ? 'Mẫu mới có số lượng giới hạn. Liên hệ để hỏi về món bạn thích.'
                 : 'New pieces are limited. Get in touch to ask about the one you like.'}

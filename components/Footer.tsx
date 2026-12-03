@@ -44,10 +44,10 @@ function Footer() {
             >
               Atelier Pascale
             </Link>
-            <p className="mt-4 max-w-md text-sm leading-6 text-ap-ink/65">{text.location}</p>
+            <p className="mt-4 max-w-md text-sm xl:text-base leading-6 text-ap-ink/65">{text.location}</p>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 text-sm md:justify-self-end md:text-right">
+          <div className="grid grid-cols-2 gap-8 text-sm xl:text-base md:justify-self-end md:text-right">
             <div className="flex flex-col gap-3">
               <Link href={`${prefix}/products/new-arrival`} className={footerLinkClassName}>
                 {text.categories}
@@ -72,7 +72,7 @@ function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-ap-ink/18 pt-5 text-xs text-ap-ink/55 md:flex-row md:items-center md:justify-between">
+        <div className="mt-12 flex flex-col gap-2 border-t border-ap-ink/18 pt-5 text-xs xl:text-sm text-ap-ink/55 md:flex-row md:items-center md:justify-between">
           <p>© 2026 Atelier Pascale. {text.rights}</p>
           <p>{text.designedBy}</p>
         </div>

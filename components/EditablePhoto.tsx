@@ -63,7 +63,7 @@ function EditablePhoto({ path, alt, className }: EditablePhotoProps) {
           <button
             type="button"
             onClick={() => fileInput.current?.click()}
-            className={`absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 cursor-pointer border border-ap-paper bg-ap-ink px-6 py-3 text-base font-semibold text-ap-paper transition group-hover:pointer-events-auto group-hover:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100 ${
+            className={`absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 cursor-pointer border border-ap-paper bg-ap-ink px-6 py-3 text-base font-semibold xl:text-lg text-ap-paper transition group-hover:pointer-events-auto group-hover:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100 ${
               message ? 'opacity-100' : 'pointer-events-none opacity-0'
             }`}
           >

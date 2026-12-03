@@ -160,7 +160,7 @@ function GiftsPage() {
           </div>
 
           <div className="mt-14 flex flex-col gap-6 border-t border-ap-ink/25 pt-6 md:flex-row md:items-center md:justify-between">
-            <p className="max-w-2xl text-base leading-7 text-ap-ink/70">
+            <p className="max-w-2xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
               {isVietnamese
                 ? 'Tìm một món quà mang dấu ấn riêng cho dịp kỷ niệm, lời cảm ơn chân thành hoặc sự quan tâm mỗi ngày.'
                 : 'Find something personal for a celebration, a thank you that means something, or just because.'}

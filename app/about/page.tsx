@@ -31,7 +31,7 @@ function AboutPage() {
 
         <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-48 md:px-8 xl:px-12">
           <div className="ml-auto max-w-2xl text-right">
-            <p className="mb-4 text-sm uppercase tracking-widest text-ap-paper/90">
+            <p className="mb-4 text-sm xl:text-base uppercase tracking-widest text-ap-paper/90">
               Atelier Pascale
             </p>
             <h1 className="font-sans text-4xl font-normal leading-tight md:text-5xl xl:text-6xl">
@@ -45,7 +45,7 @@ function AboutPage() {
         <div className="mx-auto max-w-[76rem]">
           <section className="grid gap-10 md:grid-cols-12 md:items-center xl:gap-16">
             <Reveal className="md:col-span-7 xl:col-span-5">
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                 {isVietnamese
                   ? 'Hồi sinh nghề sơn mài Việt Nam từ năm 1993'
                   : 'Reviving Vietnamese lacquer since 1993'}
@@ -67,7 +67,7 @@ function AboutPage() {
               </p>
               <Link
                 href={`${prefix}/products/new-arrival`}
-                className="mt-8 inline-block border-b border-ap-ink pb-2 text-base font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
+                className="mt-8 inline-block border-b border-ap-ink pb-2 text-base font-semibold xl:text-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
               >
                 {isVietnamese ? 'Khám phá bộ sưu tập' : 'See the collection'}
               </Link>
@@ -101,7 +101,7 @@ function AboutPage() {
             </Reveal>
             <Reveal className="md:col-span-7">
               <div className="max-w-2xl">
-                <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+                <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                   {isVietnamese ? 'Tinh hoa từ bàn tay người thợ' : 'Made by hand'}
                 </h2>
                 <p className="mt-6 text-base leading-8 text-ap-ink/75 xl:text-lg">
@@ -137,7 +137,7 @@ function AboutPage() {
 
           <section className="mt-20 grid gap-10 border-t border-ap-ink/20 pt-16 md:grid-cols-12 md:items-center xl:gap-16 xl:mt-28 xl:pt-20">
             <Reveal className="md:col-span-7 xl:col-span-6">
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                 {isVietnamese ? 'Sản xuất theo yêu cầu' : 'Custom work for projects'}
               </h2>
               <p className="mt-6 text-base leading-8 text-ap-ink/75 xl:text-lg">
@@ -190,7 +190,7 @@ function AboutPage() {
               />
             </Reveal>
             <Reveal className="md:col-span-7 xl:col-span-6">
-              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+              <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                 {isVietnamese
                   ? 'Những người đứng sau Atelier Pascale'
                   : 'The people behind Atelier Pascale'}
@@ -211,10 +211,10 @@ function AboutPage() {
           <Reveal>
             <section className="mt-20 flex flex-col gap-8 border-t border-ap-ink/20 pt-10 md:flex-row md:items-center md:justify-between xl:mt-28">
               <div>
-                <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+                <h2 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">
                   {isVietnamese ? 'Để chúng tôi giúp bạn lựa chọn' : 'Let us help you choose'}
                 </h2>
-                <p className="mt-4 max-w-xl text-base leading-7 text-ap-ink/70">
+                <p className="mt-4 max-w-xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                   {isVietnamese
                     ? 'Bạn đang quan tâm đến một món đồ? Hãy liên hệ để được tư vấn và kiểm tra tình trạng còn hàng.'
                     : 'Have a piece in mind? Get in touch for details and availability.'}
@@ -222,7 +222,7 @@ function AboutPage() {
               </div>
               <Link
                 href={`${prefix}/contact`}
-                className="inline-block shrink-0 self-start border border-ap-ink px-8 py-4 text-base font-semibold transition-colors hover:bg-ap-beige focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink md:self-auto"
+                className="inline-block shrink-0 self-start border border-ap-ink px-8 py-4 text-base font-semibold xl:text-lg transition-colors hover:bg-ap-beige focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink md:self-auto"
               >
                 {isVietnamese ? 'Liên hệ với chúng tôi' : 'Contact us'}
               </Link>

@@ -166,7 +166,7 @@ function JewelryPage() {
           </div>
 
           <div className="mt-14 flex flex-col gap-6 border-t border-ap-ink/25 pt-6 md:flex-row md:items-center md:justify-between">
-            <p className="max-w-2xl text-base leading-7 text-ap-ink/70">
+            <p className="max-w-2xl text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
               {isVietnamese
                 ? 'Liên hệ với chúng tôi để tìm hiểu mẫu hiện có, chất liệu và lựa chọn phong cách mang dấu ấn của riêng bạn.'
                 : 'Ask us about available pieces, materials and finding a style that feels like you.'}
