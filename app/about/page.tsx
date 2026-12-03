@@ -5,7 +5,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import aboutFirstImage from '../../assets/images/About/Pic 7.jpg'
 import aboutSecondImage from '../../assets/images/About/Pic 4.jpg'
-import aboutThirdImage from '../../assets/images/About/Pic 6.jpg'
+import aboutThirdImage from '../../assets/images/About/Pic 9.jpg'
+import aboutFourthImage from '../../assets/images/About/Pic 6.jpg'
 import heroImage from '../../assets/images/Background/About Background.jpg'
 import Reveal from '../../components/Reveal'
 
@@ -28,36 +29,41 @@ function AboutPage() {
         />
         <div className="absolute inset-0 bg-ap-ink/45" />
 
-        <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-48 sm:px-8 lg:px-12">
+        <div className="relative mx-auto w-full max-w-[76rem] px-5 pt-48 md:px-8 xl:px-12">
           <div className="ml-auto max-w-2xl text-right">
             <p className="mb-4 text-sm uppercase tracking-widest text-ap-paper/90">
               Atelier Pascale
             </p>
-            <h1 className="font-sans text-4xl font-normal leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-sans text-4xl font-normal leading-tight md:text-5xl xl:text-6xl">
               {isVietnamese ? 'Về chúng tôi' : 'About us'}
             </h1>
           </div>
         </div>
       </section>
 
-      <section className="px-5 py-20 sm:px-8 md:py-24 lg:px-12 lg:py-32">
+      <section className="px-5 py-20 md:px-8 md:py-24 xl:px-12 xl:py-32">
         <div className="mx-auto max-w-[76rem]">
-          <section className="grid gap-10 md:grid-cols-12 md:items-center md:gap-16">
-            <Reveal className="md:col-span-5">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+          <section className="grid gap-10 md:grid-cols-12 md:items-center xl:gap-16">
+            <Reveal className="md:col-span-7 xl:col-span-5">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                 {isVietnamese
-                  ? 'Tình yêu dành cho những điều đẹp đẽ'
-                  : 'A love for beautiful things'}
+                  ? 'Hồi sinh nghề sơn mài Việt Nam từ năm 1993'
+                  : 'Reviving Vietnamese lacquer since 1993'}
               </h2>
-              <p className="mt-6 text-base leading-8 text-ap-ink/75 md:text-lg">
+              <p className="mt-6 text-base leading-8 text-ap-ink/75 xl:text-lg">
                 {isVietnamese
-                  ? 'Atelier Pascale mang đến nghệ thuật, đồ trang trí, quà tặng và trang sức được chọn lọc qua màu sắc, chất liệu và nét riêng.'
-                  : 'Atelier Pascale has art, home decor, gifts and jewelry, each picked for its colour, texture and character.'}
+                  ? 'Năm 1993, ngay sau khi thành lập doanh nghiệp, AP bắt đầu hồi sinh nghệ thuật sơn mài truyền thống của Việt Nam. Hướng đi của chúng tôi là kế thừa và nâng tầm truyền thống sơn mài vốn nổi tiếng thành những sản phẩm nghệ thuật có tính ứng dụng, đồng thời luôn giữ chất lượng và tay nghề ở mức cao nhất.'
+                  : 'In 1993, right after it was established as an enterprise, AP began reviving the traditional Vietnamese art of lacquerware. Our approach is to take this well-known lacquer tradition and elevate it into usable art products, while keeping the highest quality and workmanship.'}
               </p>
-              <p className="mt-5 text-base leading-8 text-ap-ink/75 md:text-lg">
+              <p className="mt-5 text-base leading-8 text-ap-ink/75 xl:text-lg">
                 {isVietnamese
-                  ? 'Chúng tôi tin rằng những món đồ quanh bạn nên mang dấu ấn riêng: để tận hưởng mỗi ngày, chia sẻ với người thân hoặc lưu giữ qua nhiều năm.'
-                  : 'We think the things around you should feel personal: something you enjoy every day, share with someone or keep for years.'}
+                  ? 'Sản phẩm của chúng tôi luôn nổi bật nhờ thiết kế tinh tế và độc đáo, hòa hợp với xu hướng quốc tế đa dạng và hiện đại, cho cả thị trường thương mại lẫn nhà ở.'
+                  : 'Our products have always stood apart for their fine and unique designs, which blend into eclectic and modern international trends in both commercial and residential markets.'}
+              </p>
+              <p className="mt-5 text-base leading-8 text-ap-ink/75 xl:text-lg">
+                {isVietnamese
+                  ? 'Lượng hàng xuất khẩu của AP ngày càng tăng, và sản phẩm của chúng tôi đang dần được công nhận, có uy tín tại nhiều phòng trưng bày và gallery cao cấp trên thế giới.'
+                  : "AP's exports have grown in volume, and our work is steadily gaining recognition and prestige in fine showrooms and galleries around the world."}
               </p>
               <Link
                 href={`${prefix}/products/new-arrival`}
@@ -66,7 +72,7 @@ function AboutPage() {
                 {isVietnamese ? 'Khám phá bộ sưu tập' : 'See the collection'}
               </Link>
             </Reveal>
-            <Reveal className="md:col-span-7">
+            <Reveal className="md:col-span-5 xl:col-span-7">
               <Image
                 src={aboutFirstImage}
                 alt={
@@ -75,12 +81,12 @@ function AboutPage() {
                     : 'Two artisans sanding a lacquer panel by hand in the workshop'
                 }
                 loading="lazy"
-                className="aspect-[4/3] w-full object-cover"
+                className="aspect-[4/3] w-full object-cover md:aspect-[4/5] xl:aspect-[4/3]"
               />
             </Reveal>
           </section>
 
-          <section className="mt-20 grid gap-10 border-t border-ap-ink/20 pt-16 md:grid-cols-12 md:items-center md:gap-16 lg:mt-28 lg:pt-20">
+          <section className="mt-20 grid gap-10 border-t border-ap-ink/20 pt-16 md:grid-cols-12 md:items-center xl:gap-16 xl:mt-28 xl:pt-20">
             <Reveal className="md:col-span-5">
               <Image
                 src={aboutSecondImage}
@@ -95,33 +101,33 @@ function AboutPage() {
             </Reveal>
             <Reveal className="md:col-span-7">
               <div className="max-w-2xl">
-                <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+                <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                   {isVietnamese ? 'Tinh hoa từ bàn tay người thợ' : 'Made by hand'}
                 </h2>
-                <p className="mt-6 text-base leading-8 text-ap-ink/75 md:text-lg">
+                <p className="mt-6 text-base leading-8 text-ap-ink/75 xl:text-lg">
                   {isVietnamese
-                    ? 'Xưởng của chúng tôi là nơi những người thợ kiên nhẫn tạo tác. Mỗi công đoạn tạo hình, trang trí và hoàn thiện đều đòi hỏi sự chăm chút, tỉ mỉ và đôi bàn tay lành nghề.'
-                    : 'Work in our workshop is slow and patient. Every surface is shaped, decorated and finished by hand, and each step takes care and practice.'}
+                    ? 'Sản phẩm của chúng tôi còn gồm gốm, sành và nhiều chất liệu kết hợp, như khảm xà cừ, sừng, dát vàng bạc lá và kim loại trên nền sơn mài hoặc mặt đá.'
+                    : 'Our products also include ceramics, stoneware and combinations of materials, such as mother-of-pearl, horn, silver and gold leaf, and metals worked into lacquer and stone surfaces.'}
                 </p>
-                <div className="mt-8 grid gap-7 sm:grid-cols-2">
+                <div className="mt-8 grid gap-7 xl:grid-cols-2">
                   <div>
-                    <h3 className="text-base font-semibold">
-                      {isVietnamese ? 'Những người làm nên tác phẩm' : 'People behind the pieces'}
+                    <h3 className="text-base font-semibold xl:text-lg">
+                      {isVietnamese ? 'Nghệ nhân truyền thống' : 'Traditional artisans'}
                     </h3>
-                    <p className="mt-3 text-sm leading-7 text-ap-ink/70">
+                    <p className="mt-3 text-base leading-8 text-ap-ink/75 xl:text-lg">
                       {isVietnamese
-                        ? 'Người thợ gửi gắm kỹ năng và kinh nghiệm vào từng chi tiết mà bạn nhìn thấy và cảm nhận.'
-                        : "The details you see and touch come from our makers' skill and experience."}
+                        ? 'Toàn bộ những công đoạn tỉ mỉ đều do các nghệ nhân truyền thống lành nghề của chúng tôi thực hiện.'
+                        : 'All of this intricate work is done by our skilled traditional artisans.'}
                     </p>
                   </div>
                   <div>
-                    <h3 className="text-base font-semibold">
-                      {isVietnamese ? 'Nét riêng trong từng chi tiết' : 'Character in every detail'}
+                    <h3 className="text-base font-semibold xl:text-lg">
+                      {isVietnamese ? 'Bộ sưu tập chăn ga gối' : 'Bedding Collections'}
                     </h3>
-                    <p className="mt-3 text-sm leading-7 text-ap-ink/70">
+                    <p className="mt-3 text-base leading-8 text-ap-ink/75 xl:text-lg">
                       {isVietnamese
-                        ? 'Từ đường cong đến lớp trang trí hoàn thiện, những lựa chọn nhỏ tạo nên cá tính của mỗi món đồ.'
-                        : 'A curved outline or a decorative finish: small decisions like these give a piece its personality.'}
+                        ? 'Với Bộ sưu tập chăn ga gối của AP, chúng tôi có thể kết hợp thêu tay và thêu máy cho các dự án thương mại như khăn trải bàn, khăn phủ giường, vỏ gối trang trí, khăn ăn, áo choàng tắm và đồng phục.'
+                        : 'For AP Bedding Collections, we can combine handmade and machine embroidery for commercial projects, such as runners, bed covers, decorative pillowcases, napkins, bathrobes and uniforms.'}
                     </p>
                   </div>
                 </div>
@@ -129,27 +135,51 @@ function AboutPage() {
             </Reveal>
           </section>
 
-          <section className="mt-20 grid gap-10 border-t border-ap-ink/20 pt-16 md:grid-cols-12 md:items-center md:gap-16 lg:mt-28 lg:pt-20">
-            <Reveal className="md:col-span-6">
-              <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
-                {isVietnamese
-                  ? 'Những người đứng sau Atelier Pascale'
-                  : 'The people behind Atelier Pascale'}
+          <section className="mt-20 grid gap-10 border-t border-ap-ink/20 pt-16 md:grid-cols-12 md:items-center xl:gap-16 xl:mt-28 xl:pt-20">
+            <Reveal className="md:col-span-7 xl:col-span-6">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+                {isVietnamese ? 'Sản xuất theo yêu cầu' : 'Custom work for projects'}
               </h2>
-              <p className="mt-6 text-base leading-8 text-ap-ink/75 md:text-lg">
+              <p className="mt-6 text-base leading-8 text-ap-ink/75 xl:text-lg">
                 {isVietnamese
-                  ? 'Câu chuyện của chúng tôi còn là câu chuyện về những con người tạo nên Atelier Pascale, từ xưởng chế tác đến bộ sưu tập bạn thấy ở đây.'
-                  : 'Our story is also about the people who make it possible, from the workshop to the collection you see here.'}
+                  ? 'Bên cạnh Bộ sưu tập đồ trang trí nội thất và Bộ sưu tập chăn ga gối của riêng mình, chúng tôi hợp tác chặt chẽ với nhiều khách hàng và nhà thiết kế cho các dự án thương mại để sản xuất số lượng lớn phụ kiện theo yêu cầu như khay, bình, hộp, bát, đáp ứng nhu cầu riêng của từng khách hàng.'
+                  : "Alongside our in-house Home Accessory Collections and Bedding Collections, we work closely with many commercial project buyers and designers to produce custom-made accessories in large quantities, such as trays, vases, boxes and bowls, made to each client's specific needs."}
               </p>
-              <p className="mt-5 text-base leading-8 text-ap-ink/75 md:text-lg">
+              <p className="mt-5 text-base leading-8 text-ap-ink/75 xl:text-lg">
                 {isVietnamese
-                  ? 'Cùng làm việc và sẻ chia những khoảnh khắc là một phần cuộc sống mỗi ngày tại Atelier Pascale. Sự gắn kết ấy là điều chúng tôi luôn trân trọng.'
-                  : 'Working and spending time together is part of everyday life at Atelier Pascale, and that closeness matters a lot to us.'}
+                  ? 'Khi ký hợp đồng, chúng tôi làm mẫu cho tất cả sản phẩm thiết kế riêng để khách hàng duyệt trước khi sản xuất chính thức. Tùy độ phức tạp, mỗi mẫu cần từ 20 đến 30 ngày.'
+                  : 'For contracts, we provide samples of all custom-designed products for approval before final production. Depending on how intricate or simple it is, each sample takes 20 to 30 days.'}
+              </p>
+              <p className="mt-5 text-base leading-8 text-ap-ink/75 xl:text-lg">
+                {isVietnamese
+                  ? 'Chúng tôi làm việc chặt chẽ với khách hàng và nhà thiết kế để mang đến sản phẩm chất lượng tốt nhất trong ngân sách cho phép. Chúng tôi cũng cung cấp dịch vụ thiết kế ngay tại công ty như một phần của dịch vụ khách hàng.'
+                  : 'We work very closely with our buyers and designers to provide the best quality products within the given budget. We also offer in-house design services as part of our customer service.'}
+              </p>
+              <p className="mt-5 text-base leading-8 text-ap-ink/75 xl:text-lg">
+                {isVietnamese
+                  ? 'Chúng tôi rất tự hào và luôn đảm bảo cho mọi sản phẩm của AP, với chất lượng và tay nghề ở mức tốt nhất. Để tăng doanh số xuất khẩu, AP sẽ tiếp tục quảng bá ra thị trường nước ngoài và không ngừng cải thiện dịch vụ khách hàng.'
+                  : 'We are very proud of, and stand behind, every AP product, made at the finest level of quality and workmanship. To grow its export sales, AP plans to keep marketing overseas and to further improve its customer service.'}
               </p>
             </Reveal>
-            <Reveal className="md:col-span-6">
+            <Reveal className="md:col-span-5 xl:col-span-6">
               <Image
                 src={aboutThirdImage}
+                alt={
+                  isVietnamese
+                    ? 'Các nghệ nhân cùng mài những chiếc hộp sơn mài tại xưởng'
+                    : 'Artisans sanding lacquer boxes together at the workshop'
+                }
+                loading="lazy"
+                className="aspect-[4/5] w-full object-cover md:aspect-[7/8]"
+              />
+            </Reveal>
+          </section>
+
+          <section className="mt-20 grid gap-10 border-t border-ap-ink/20 pt-16 md:grid-cols-12 md:items-center xl:gap-16 xl:mt-28 xl:pt-20">
+            {/* On phones the photo goes under the text */}
+            <Reveal className="order-last md:order-first md:col-span-5 xl:col-span-6">
+              <Image
+                src={aboutFourthImage}
                 alt={
                   isVietnamese
                     ? 'Đội ngũ Atelier Pascale cùng dùng bữa'
@@ -159,12 +189,29 @@ function AboutPage() {
                 className="aspect-[14/15] w-full object-cover"
               />
             </Reveal>
+            <Reveal className="md:col-span-7 xl:col-span-6">
+              <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
+                {isVietnamese
+                  ? 'Những người đứng sau Atelier Pascale'
+                  : 'The people behind Atelier Pascale'}
+              </h2>
+              <p className="mt-6 text-base leading-8 text-ap-ink/75 xl:text-lg">
+                {isVietnamese
+                  ? 'Câu chuyện của chúng tôi còn là câu chuyện về những con người tạo nên Atelier Pascale, từ xưởng chế tác đến bộ sưu tập bạn thấy ở đây.'
+                  : 'Our story is also about the people who make it possible, from the workshop to the collection you see here.'}
+              </p>
+              <p className="mt-5 text-base leading-8 text-ap-ink/75 xl:text-lg">
+                {isVietnamese
+                  ? 'Cùng làm việc và sẻ chia những khoảnh khắc là một phần cuộc sống mỗi ngày tại Atelier Pascale. Sự gắn kết ấy là điều chúng tôi luôn trân trọng.'
+                  : 'Working and spending time together is part of everyday life at Atelier Pascale, and that closeness matters a lot to us.'}
+              </p>
+            </Reveal>
           </section>
 
           <Reveal>
-            <section className="mt-20 flex flex-col gap-8 border-t border-ap-ink/20 pt-10 md:flex-row md:items-center md:justify-between lg:mt-28">
+            <section className="mt-20 flex flex-col gap-8 border-t border-ap-ink/20 pt-10 md:flex-row md:items-center md:justify-between xl:mt-28">
               <div>
-                <h2 className="font-sans text-3xl font-normal leading-snug md:text-4xl">
+                <h2 className="font-sans text-3xl font-normal leading-snug xl:text-4xl">
                   {isVietnamese ? 'Để chúng tôi giúp bạn lựa chọn' : 'Let us help you choose'}
                 </h2>
                 <p className="mt-4 max-w-xl text-base leading-7 text-ap-ink/70">
