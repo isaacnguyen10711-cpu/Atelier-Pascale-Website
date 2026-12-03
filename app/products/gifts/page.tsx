@@ -107,7 +107,7 @@ function GiftsPage() {
                       <EditablePhoto
                         path={piece.path}
                         alt={piece.alt[language]}
-                        className="aspect-[4/5] object-cover md:h-[30rem]"
+                        className="aspect-[4/5] object-cover md:h-[22rem] xl:h-[30rem]"
                       />
                     </div>
                   </figure>
@@ -136,7 +136,7 @@ function GiftsPage() {
                   <EditablePhoto
                     path={giftPieces[3].path}
                     alt={giftPieces[3].alt[language]}
-                    className="aspect-[4/5] object-cover md:aspect-auto md:h-[38rem]"
+                    className="aspect-[4/5] object-cover md:aspect-auto md:h-[26rem] xl:h-[38rem]"
                   />
                 </div>
               </figure>
@@ -150,7 +150,7 @@ function GiftsPage() {
                       <EditablePhoto
                         path={piece.path}
                         alt={piece.alt[language]}
-                        className="aspect-[4/3] object-cover md:h-[18rem]"
+                        className="aspect-[4/3] object-cover md:h-[12rem] xl:h-[18rem]"
                       />
                     </div>
                   </figure>

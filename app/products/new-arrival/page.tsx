@@ -95,7 +95,7 @@ function NewArrivalPage() {
                       <EditablePhoto
                         path={piece.path}
                         alt={piece.alt[language]}
-                        className="aspect-[4/5] object-cover md:h-[30rem]"
+                        className="aspect-[4/5] object-cover md:h-[22rem] xl:h-[30rem]"
                       />
                     </div>
                   </figure>
@@ -125,7 +125,7 @@ function NewArrivalPage() {
                   <EditablePhoto
                     path={newPieces[3].path}
                     alt={newPieces[3].alt[language]}
-                    className="aspect-[4/3] object-cover md:aspect-auto md:h-[32rem]"
+                    className="aspect-[4/3] object-cover md:aspect-auto md:h-[22rem] xl:h-[32rem]"
                   />
                 </div>
               </figure>
@@ -137,7 +137,7 @@ function NewArrivalPage() {
                   <EditablePhoto
                     path={newPieces[4].path}
                     alt={newPieces[4].alt[language]}
-                    className="aspect-[4/5] object-cover md:aspect-auto md:h-[32rem]"
+                    className="aspect-[4/5] object-cover md:aspect-auto md:h-[22rem] xl:h-[32rem]"
                   />
                 </div>
               </figure>

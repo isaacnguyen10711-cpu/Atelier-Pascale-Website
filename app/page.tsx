@@ -160,8 +160,8 @@ function HomePage() {
 
       <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
         <Reveal>
-          <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-14">
-            <div className="md:col-span-7">
+          <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-10 xl:gap-14">
+            <div className="md:col-span-6 xl:col-span-7">
               <div className="overflow-hidden bg-ap-muted">
                 <EditablePhoto
                   path="home-decor/Pic 11.jpg"
@@ -170,7 +170,7 @@ function HomePage() {
                 />
               </div>
             </div>
-            <div className="md:col-span-5 md:pl-4">
+            <div className="md:col-span-6 xl:col-span-5 xl:pl-4">
               <h2 className={titleClassName}>{text.newArrivals}</h2>
               <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {text.newArrivalsDescription}
@@ -200,7 +200,7 @@ function HomePage() {
             <h2 className={`max-w-2xl ${titleClassName}`}>{text.exploreCategories}</h2>
           </Reveal>
 
-          <div className="mt-10 grid gap-5 md:grid-cols-12 md:auto-rows-[19rem]">
+          <div className="mt-10 grid gap-5 md:grid-cols-12 md:auto-rows-[15rem] xl:auto-rows-[19rem]">
             {categories.map((category, index) => (
               <Reveal key={category.href} className={category.className}>
                 {/* The link sits on top of the photo, so the admin's Replace button isn't inside the link */}
@@ -290,7 +290,7 @@ function HomePage() {
               alt={text.images.about}
               className="h-full min-h-[28rem] w-full object-cover order-1"
             />
-            <div className="flex items-center px-7 py-14 md:px-14 md:order-2 xl:px-20">
+            <div className="flex items-center px-7 py-14 md:px-10 md:order-2 xl:px-20">
               <div>
                 <h2 className={titleClassName}>{text.storyTitle}</h2>
                 <p className="mt-5 max-w-md text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">

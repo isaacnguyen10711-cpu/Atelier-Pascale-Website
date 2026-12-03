@@ -89,7 +89,7 @@ function ArtPage() {
                 <EditablePhoto
                   path={artPieces[0].path}
                   alt={artPieces[0].alt[language]}
-                  className="aspect-[4/3] object-cover md:aspect-auto md:h-[40rem]"
+                  className="aspect-[4/3] object-cover md:aspect-auto md:h-[28rem] xl:h-[40rem]"
                 />
               </div>
             </figure>
@@ -102,7 +102,7 @@ function ArtPage() {
                   <EditablePhoto
                     path={artPieces[1].path}
                     alt={artPieces[1].alt[language]}
-                    className="aspect-[4/5] object-cover object-top md:h-[38rem]"
+                    className="aspect-[4/5] object-cover object-top md:h-[26rem] xl:h-[38rem]"
                   />
                 </div>
               </figure>
@@ -114,7 +114,7 @@ function ArtPage() {
                   <EditablePhoto
                     path={artPieces[2].path}
                     alt={artPieces[2].alt[language]}
-                    className="aspect-[4/3] object-cover md:h-[30rem]"
+                    className="aspect-[4/3] object-cover md:h-[22rem] xl:h-[30rem]"
                   />
                 </div>
               </figure>
@@ -145,7 +145,7 @@ function ArtPage() {
                   <EditablePhoto
                     path={artPieces[3].path}
                     alt={artPieces[3].alt[language]}
-                    className="aspect-[4/5] object-cover md:h-[34rem]"
+                    className="aspect-[4/5] object-cover md:h-[24rem] xl:h-[34rem]"
                   />
                 </div>
               </figure>
@@ -157,7 +157,7 @@ function ArtPage() {
                   <EditablePhoto
                     path={artPieces[4].path}
                     alt={artPieces[4].alt[language]}
-                    className="aspect-[4/3] object-cover md:h-[34rem]"
+                    className="aspect-[4/3] object-cover md:h-[24rem] xl:h-[34rem]"
                   />
                 </div>
               </figure>

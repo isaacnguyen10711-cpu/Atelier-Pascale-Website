@@ -89,7 +89,7 @@ function JewelryPage() {
                   <EditablePhoto
                     path={jewelryPieces[0].path}
                     alt={jewelryPieces[0].alt[language]}
-                    className="aspect-[4/5] object-cover md:h-[46rem]"
+                    className="aspect-[4/5] object-cover md:h-[32rem] xl:h-[46rem]"
                   />
                 </div>
               </figure>
@@ -102,7 +102,7 @@ function JewelryPage() {
                     <EditablePhoto
                       path={jewelryPieces[1].path}
                       alt={jewelryPieces[1].alt[language]}
-                      className="aspect-[4/3] object-cover md:h-[18rem]"
+                      className="aspect-[4/3] object-cover md:h-[12rem] xl:h-[18rem]"
                     />
                   </div>
                 </figure>
@@ -114,7 +114,7 @@ function JewelryPage() {
                     <EditablePhoto
                       path={jewelryPieces[2].path}
                       alt={jewelryPieces[2].alt[language]}
-                      className="aspect-[4/5] object-cover md:h-[26rem]"
+                      className="aspect-[4/5] object-cover md:h-[18rem] xl:h-[26rem]"
                     />
                   </div>
                 </figure>
@@ -146,7 +146,7 @@ function JewelryPage() {
                   <EditablePhoto
                     path={jewelryPieces[3].path}
                     alt={jewelryPieces[3].alt[language]}
-                    className="aspect-[4/5] object-contain md:h-[40rem]"
+                    className="aspect-[4/5] object-contain md:h-[28rem] xl:h-[40rem]"
                   />
                 </div>
               </figure>
@@ -158,7 +158,7 @@ function JewelryPage() {
                   <EditablePhoto
                     path={jewelryPieces[4].path}
                     alt={jewelryPieces[4].alt[language]}
-                    className="aspect-[4/5] object-cover md:h-[40rem]"
+                    className="aspect-[4/5] object-cover md:h-[28rem] xl:h-[40rem]"
                   />
                 </div>
               </figure>

@@ -97,7 +97,7 @@ function HomeDecorPage() {
                   <EditablePhoto
                     path={homeDecorPieces[0].path}
                     alt={homeDecorPieces[0].alt[language]}
-                    className="aspect-[4/5] object-cover md:aspect-auto md:h-[38rem]"
+                    className="aspect-[4/5] object-cover md:aspect-auto md:h-[26rem] xl:h-[38rem]"
                   />
                 </div>
               </figure>
@@ -109,7 +109,7 @@ function HomeDecorPage() {
                   <EditablePhoto
                     path={homeDecorPieces[1].path}
                     alt={homeDecorPieces[1].alt[language]}
-                    className="aspect-[4/5] object-cover object-[35%] md:aspect-auto md:h-[38rem]"
+                    className="aspect-[4/5] object-cover object-[35%] md:aspect-auto md:h-[26rem] xl:h-[38rem]"
                   />
                 </div>
               </figure>
@@ -140,7 +140,7 @@ function HomeDecorPage() {
                   <EditablePhoto
                     path={homeDecorPieces[2].path}
                     alt={homeDecorPieces[2].alt[language]}
-                    className="aspect-[4/5] object-cover md:h-[30rem]"
+                    className="aspect-[4/5] object-cover md:h-[22rem] xl:h-[30rem]"
                   />
                 </div>
               </figure>
@@ -152,7 +152,7 @@ function HomeDecorPage() {
                   <EditablePhoto
                     path={homeDecorPieces[3].path}
                     alt={homeDecorPieces[3].alt[language]}
-                    className="aspect-[4/5] object-cover md:h-[36rem]"
+                    className="aspect-[4/5] object-cover md:h-[26rem] xl:h-[36rem]"
                   />
                 </div>
               </figure>
@@ -164,7 +164,7 @@ function HomeDecorPage() {
                   <EditablePhoto
                     path={homeDecorPieces[4].path}
                     alt={homeDecorPieces[4].alt[language]}
-                    className="aspect-[4/5] object-cover md:h-[30rem]"
+                    className="aspect-[4/5] object-cover md:h-[22rem] xl:h-[30rem]"
                   />
                 </div>
               </figure>
