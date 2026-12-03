@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 import { SessionProvider } from 'next-auth/react'
+import { GoogleAnalytics } from '@next/third-parties/google'
 import logo from '../assets/images/logo AP.png'
 import NavBar from '../components/NavBar'
 import Footer from '../components/Footer'
@@ -34,6 +35,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Footer />
         </SessionProvider>
       </body>
+      {/* Counts visitors in Google Analytics */}
+      <GoogleAnalytics gaId="G-8W5JEMKKC5" />
     </html>
   )
 }
