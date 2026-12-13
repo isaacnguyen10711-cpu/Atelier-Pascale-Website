@@ -45,10 +45,10 @@ function ContactPage() {
                 </p>
                 <div className="mt-5 flex flex-col items-start gap-4 md:flex-row md:items-center md:gap-7">
                   <a
-                    href="tel:+84913008959"
+                    href="tel:+84945597231"
                     className="text-base font-semibold xl:text-lg underline decoration-ap-ink/35 underline-offset-4 transition hover:decoration-ap-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
                   >
-                    +84 913008959
+                    +84 945597231
                   </a>
                   <a
                     href="https://www.facebook.com/TraditionalLacquer/#"
