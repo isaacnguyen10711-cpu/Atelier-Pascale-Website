@@ -34,7 +34,7 @@ Atelier Pascale makes traditional Vietnamese lacquerware in its own workshop, wi
 
 - Stack: Next.js App Router, React, TypeScript, Tailwind CSS v4, Motion. Deployed on Vercel with a custom domain.
 - Admin login: Google sign-in through Auth.js v5, limited to an email allowlist. Public visitors never log in.
-- Open: where uploaded photos will be stored. The admin page design is built, but uploading and deleting are not connected yet.
+- Product photos are stored in an AWS S3 bucket (`atelier-pascale-photos`), with one folder per category. A signed-in admin can replace a photo with the Replace photo button on each page. Adding and deleting photos are not built yet.
 - Open: whether customers will get accounts in the future, and whether the business owner will do uploads herself later. If she does, the admin page should be easy for a non-technical user to use.
 
 ## Brand Commitments
@@ -45,7 +45,8 @@ Atelier Pascale makes traditional Vietnamese lacquerware in its own workshop, wi
 
 ## Evidence on Hand
 
-- Real photos of products, the workshop and the team in `assets/images/` (About, Art, Gift, Home Decor, Jewelry, Background).
+- Real product photos in the S3 bucket (Art, Gifts, Home Decor, Jewelry, New Arrival).
+- Real photos of the workshop and the team, plus page backgrounds, in `assets/images/` (About, Background).
 - Existing English and Vietnamese copy in the page files under `app/`.
 - Absent, so never invent them: prices, testimonials, reviews, customer names, stockists, press, awards, shipping or delivery terms, and founding dates or history beyond the current About copy.
 
