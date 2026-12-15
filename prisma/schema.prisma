@@ -1,0 +1,51 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// main collections, e.g. home accessories, jewelry
+model Category {
+  id     Int    @id @default(autoincrement())
+  slug   String @unique // used in the url, e.g. 'home-accessories'
+  nameEn String
+  nameVi String
+
+  subcategories Subcategory[]
+  products      Product[]
+}
+
+// smaller groups inside a category, e.g. vases and pictures in home accessories
+model Subcategory {
+  id     Int    @id @default(autoincrement())
+  slug   String @unique // e.g. 'vases'
+  nameEn String
+  nameVi String
+
+  // each sub category belongs to one category
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
+
+  products Product[]
+}
+
+model Product {
+  id            Int      @id @default(autoincrement())
+  nameEn        String
+  nameVi        String
+  descriptionEn String?
+  descriptionVi String?
+  photoPaths    String[] // where the photos are in S3, e.g. ['gifts/Pic 1.jpg', 'gifts/Pic 2.jpg']
+  createdAt     DateTime @default(now())
+
+  // each product belongs to one category
+  categoryId Int
+  category   Category @relation(fields: [categoryId], references: [id])
+
+  // sub category is optional, some categories won't have any
+  subcategoryId Int?
+  subcategory   Subcategory? @relation(fields: [subcategoryId], references: [id])
+}
