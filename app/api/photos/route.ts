@@ -1,7 +1,7 @@
 import { PutObjectCommand, S3Client } from '@aws-sdk/client-s3'
 import { auth } from '@/auth'
 
-// On EC2 the S3 client uses the server's IAM role, so no access keys are needed.
+// The S3 client gets its AWS keys from the env vars set on Vercel.
 const s3 = new S3Client({ region: 'ap-southeast-2' })
 const bucket = 'atelier-pascale-photos'
 const maxSize = 20 * 1024 * 1024 // 20 MB
