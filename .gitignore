@@ -8,12 +8,13 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
-dist
-dist-ssr
+
 .next/
 out/
 *.tsbuildinfo
 *.local
+.vercel
+next-env.d.ts
 
 # Editor directories and files
 .vscode/*
