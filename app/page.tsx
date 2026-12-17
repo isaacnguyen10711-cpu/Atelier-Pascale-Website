@@ -29,9 +29,6 @@ const homepageTranslations = {
       { name: 'Gifts', description: 'Pieces to give on the occasions that matter.' },
       { name: 'Jewelry', description: 'Small personal pieces to wear every day.' },
     ],
-    art: 'Art',
-    artDescription:
-      'Expressive works that add colour to a room and give it a point of view of its own.',
     storyTitle: 'Our story',
     storyDescription:
       "At Atelier Pascale you'll find art, home pieces and gifts chosen to stay beautiful for years, along with personal service.",
@@ -40,8 +37,6 @@ const homepageTranslations = {
       hero: 'Atelier Pascale home interior with decorative lacquerware',
       featured: 'A featured decorative piece from Atelier Pascale',
       categories: ['Home Accessories collection', 'Gifts collection', 'Jewelry collection'],
-      artFirst: 'Decorative artwork from Atelier Pascale',
-      artSecond: 'Artwork displayed by Atelier Pascale',
       about: 'The people behind Atelier Pascale',
     },
   },
@@ -65,9 +60,6 @@ const homepageTranslations = {
       { name: 'Quà tặng', description: 'Những món quà tinh tế dành cho các dịp đặc biệt.' },
       { name: 'Trang sức', description: 'Điểm nhấn được chọn lọc để đồng hành cùng bạn mỗi ngày.' },
     ],
-    art: 'Nghệ thuật',
-    artDescription:
-      'Những tác phẩm giàu cảm xúc, mang màu sắc, cá tính và góc nhìn riêng vào không gian sống.',
     storyTitle: 'Câu chuyện của chúng tôi',
     storyDescription:
       'Atelier Pascale kết nối nghệ thuật, đồ trang trí và quà tặng tinh tế, với mong muốn mang đến vẻ đẹp bền lâu cùng sự tư vấn tận tâm.',
@@ -76,8 +68,6 @@ const homepageTranslations = {
       hero: 'Không gian Atelier Pascale với các món đồ trang trí sơn mài',
       featured: 'Món đồ trang trí nổi bật của Atelier Pascale',
       categories: ['Bộ sưu tập phụ kiện trang trí', 'Bộ sưu tập quà tặng', 'Bộ sưu tập trang sức'],
-      artFirst: 'Tác phẩm nghệ thuật trang trí của Atelier Pascale',
-      artSecond: 'Tác phẩm nghệ thuật được trưng bày tại Atelier Pascale',
       about: 'Những người đứng sau Atelier Pascale',
     },
   },
@@ -236,37 +226,6 @@ function HomePage() {
             ))}
           </div>
         </div>
-      </section>
-
-      <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
-        <Reveal>
-          <div className="mx-auto mb-10 max-w-[76rem]">
-            <div className="max-w-lg">
-              <h2 className={titleClassName}>{text.art}</h2>
-              <p className="mt-5 text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
-                {text.artDescription}
-              </p>
-            </div>
-          </div>
-          <div className="mx-auto max-w-[76rem]">
-            <div className="grid gap-5 md:grid-cols-2">
-              <div className="overflow-hidden bg-ap-muted">
-                <ProductPhoto
-                  path="art/Pic 1.jpg"
-                  alt={text.images.artFirst}
-                  className="aspect-[4/3] object-cover"
-                />
-              </div>
-              <div className="overflow-hidden bg-ap-muted">
-                <ProductPhoto
-                  path="art/Pic 7.jpg"
-                  alt={text.images.artSecond}
-                  className="aspect-[4/3] object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </Reveal>
       </section>
 
       <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
