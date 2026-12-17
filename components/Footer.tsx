@@ -33,14 +33,14 @@ function Footer() {
   return (
     <footer
       lang={language}
-      className="bg-ap-beige px-5 py-12 text-ap-ink md:px-8 md:py-16 xl:px-12"
+      className="bg-ap-beige px-5 py-10 text-ap-ink md:px-8 md:py-14 xl:px-12"
     >
       <div className="mx-auto max-w-[76rem]">
         <div className="grid gap-12 md:grid-cols-[7fr_5fr] md:items-end">
           <div>
             <Link
               href={language === 'vi' ? '/vi/' : '/'}
-              className="font-display text-4xl italic tracking-wide md:text-5xl"
+              className="font-display text-4xl tracking-wide md:text-5xl"
             >
               Atelier Pascale
             </Link>
