@@ -13,10 +13,10 @@ function ContactPage() {
 
   return (
     <main lang={language} className="bg-ap-paper text-ap-ink">
-      <section className="px-5 pb-20 pt-36 md:px-8 md:pb-24 md:pt-32 xl:px-12">
-        <div className="mx-auto grid min-h-[calc(100dvh-16rem)] max-w-[76rem] gap-16 md:grid-cols-12 md:items-center md:gap-12">
+      <section className="flex min-h-screen items-center px-5 pb-20 pt-36 md:px-8 md:pb-24 md:pt-32 xl:px-12">
+        <div className="mx-auto grid w-full max-w-[76rem] gap-16 md:grid-cols-12 md:items-center md:gap-12">
           <Reveal className="md:col-span-5">
-            <h1 className="font-sans text-4xl font-normal leading-tight md:text-5xl xl:text-6xl">
+            <h1 className="font-sans text-3xl font-normal leading-tight md:text-4xl xl:text-5xl">
               {isVietnamese ? 'Liên hệ' : 'Contact us'}
             </h1>
           </Reveal>
