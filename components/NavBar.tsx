@@ -70,7 +70,12 @@ function NavBar({ categories }: NavBarProps) {
   const vietnamesePath = `/vi${englishPath}`
 
   // Contact and admin have a light background, so use dark navbar text on them.
-  const usesLightNavigation = englishPath === '/contact' || englishPath === '/contact/' || englishPath.startsWith('/admin')
+  // Product details pages (e.g. '/products/home-accessories/5') have 3 parts in the path and no dark hero either.
+  const pathParts = englishPath.split('/').filter((part) => part !== '')
+  const isProductDetails = pathParts[0] === 'products' && pathParts.length === 3
+
+  const usesLightNavigation =
+    englishPath === '/contact' || englishPath === '/contact/' || englishPath.startsWith('/admin') || isProductDetails
 
   return (
     <nav

@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import prisma from '@/lib/prisma'
 import ProductPhoto from './ProductPhoto'
 import Reveal from './Reveal'
@@ -38,16 +39,21 @@ async function ProductList({ category, subcategory, language }: ProductListProps
         // skip products that don't have a photo yet
         if (!firstPhoto) return null
 
+        // e.g. '/products/home-accessories/5' or '/vi/products/home-accessories/5'
+        const detailsPath = `${language === 'vi' ? '/vi' : ''}/products/${category}/${product.id}`
+
         return (
           <Reveal key={product.id}>
-            <figure>
-              <div className="overflow-hidden bg-ap-beige">
-                <ProductPhoto path={firstPhoto} alt={name} className="aspect-[4/5] object-cover" />
-              </div>
-              <figcaption className="mt-2 text-base font-semibold leading-6 text-ap-ink md:mt-3 xl:text-lg">
-                {name}
-              </figcaption>
-            </figure>
+            <Link href={detailsPath}>
+              <figure>
+                <div className="overflow-hidden bg-ap-beige">
+                  <ProductPhoto path={firstPhoto} alt={name} className="aspect-[4/5] object-cover" />
+                </div>
+                <figcaption className="mt-2 text-base font-semibold leading-6 text-ap-ink md:mt-3 xl:text-lg">
+                  {name}
+                </figcaption>
+              </figure>
+            </Link>
           </Reveal>
         )
       })}
