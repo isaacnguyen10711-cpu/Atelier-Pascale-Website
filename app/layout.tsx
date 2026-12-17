@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import { SessionProvider } from 'next-auth/react'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import logo from '../assets/images/logo AP.png'
-import NavBar from '../components/NavBar'
+import NavBarServer from '../components/NavBarServer'
 import Footer from '../components/Footer'
 import ScrollToTop from '../components/ScrollToTop'
 import './globals.css'
@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         {/* Lets client components check who is logged in with useSession() */}
         <SessionProvider>
           <ScrollToTop />
-          <NavBar />
+          <NavBarServer />
           {children}
           <Footer />
         </SessionProvider>

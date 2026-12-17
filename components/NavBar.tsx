@@ -4,14 +4,22 @@ import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+
+// one category from the db, NavBarServer passes these in
+type Category = {
+  slug: string
+  nameEn: string
+  nameVi: string
+}
+
+type NavBarProps = {
+  categories: Category[]
+}
+
+// category links come from the db, these are just the normal pages after them
 const translations = {
   en: {
     links: [
-      { label: 'New Arrival', href: '/products/new-arrival' },
-      { label: 'Home Decor', href: '/products/home-decor' },
-      { label: 'Gifts', href: '/products/gifts' },
-      { label: 'Jewelry', href: '/products/jewelry' },
-      { label: 'Art', href: '/products/art' },
       { label: 'About', href: '/about' },
       { label: 'Contact', href: '/contact' },
     ],
@@ -20,11 +28,6 @@ const translations = {
   },
   vi: {
     links: [
-      { label: 'Mẫu mới', href: '/vi/products/new-arrival' },
-      { label: 'Trang trí nhà', href: '/vi/products/home-decor' },
-      { label: 'Quà tặng', href: '/vi/products/gifts' },
-      { label: 'Trang sức', href: '/vi/products/jewelry' },
-      { label: 'Nghệ thuật', href: '/vi/products/art' },
       { label: 'Giới thiệu', href: '/vi/about' },
       { label: 'Liên hệ', href: '/vi/contact' },
     ],
@@ -33,7 +36,7 @@ const translations = {
   },
 }
 
-function NavBar() {
+function NavBar({ categories }: NavBarProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const pathname = usePathname()
   // Read the current URL path, for example '/about/' or '/vi/about/'.
@@ -46,6 +49,17 @@ function NavBar() {
   // Choose the English or Vietnamese navbar text.
   const language = isVietnamese ? 'vi' : 'en'
   const text = translations[language]
+
+  // turn each category into a link, e.g. 'gifts' becomes '/products/gifts' or '/vi/products/gifts'
+  const categoryLinks = categories.map((category) => {
+    if (isVietnamese) {
+      return { label: category.nameVi, href: `/vi/products/${category.slug}` }
+    }
+    return { label: category.nameEn, href: `/products/${category.slug}` }
+  })
+
+  // categories first, then about and contact
+  const links = [...categoryLinks, ...text.links]
 
   // Destination for the EN button: remove '/vi' from a Vietnamese URL.
   // Example: '/vi/about/' becomes '/about/'. For '/vi', use '/' (home).
@@ -72,7 +86,7 @@ function NavBar() {
         </Link>
 
         <div className="hidden items-center gap-5 xl:flex">
-          {text.links.map((link) => (
+          {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
@@ -132,7 +146,7 @@ function NavBar() {
       {isMenuOpen && (
         <div className="border-t border-white/20 bg-ap-ink/96 px-5 py-7 backdrop-blur-md xl:hidden">
           <div className="mx-auto flex max-w-[76rem] flex-col gap-5">
-            {text.links.map((link) => (
+            {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
