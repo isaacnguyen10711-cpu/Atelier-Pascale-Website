@@ -23,7 +23,7 @@ const homepageTranslations = {
     exploreCategories: 'Explore the collections',
     categories: [
       {
-        name: 'Home Decor',
+        name: 'Home Accessories',
         description: 'Objects that make everyday rooms feel warmer and more personal.',
       },
       { name: 'Gifts', description: 'Pieces to give on the occasions that matter.' },
@@ -32,7 +32,6 @@ const homepageTranslations = {
     art: 'Art',
     artDescription:
       'Expressive works that add colour to a room and give it a point of view of its own.',
-    exploreArt: 'Explore art',
     storyTitle: 'Our story',
     storyDescription:
       "At Atelier Pascale you'll find art, home pieces and gifts chosen to stay beautiful for years, along with personal service.",
@@ -40,7 +39,7 @@ const homepageTranslations = {
     images: {
       hero: 'Atelier Pascale home interior with decorative lacquerware',
       featured: 'A featured decorative piece from Atelier Pascale',
-      categories: ['Home Decor collection', 'Gifts collection', 'Jewelry collection'],
+      categories: ['Home Accessories collection', 'Gifts collection', 'Jewelry collection'],
       artFirst: 'Decorative artwork from Atelier Pascale',
       artSecond: 'Artwork displayed by Atelier Pascale',
       about: 'The people behind Atelier Pascale',
@@ -60,7 +59,7 @@ const homepageTranslations = {
     exploreCategories: 'Khám phá bộ sưu tập',
     categories: [
       {
-        name: 'Trang trí nhà',
+        name: 'Phụ kiện trang trí',
         description: 'Những món đồ mang lại sự ấm áp và nét riêng cho không gian sống.',
       },
       { name: 'Quà tặng', description: 'Những món quà tinh tế dành cho các dịp đặc biệt.' },
@@ -69,7 +68,6 @@ const homepageTranslations = {
     art: 'Nghệ thuật',
     artDescription:
       'Những tác phẩm giàu cảm xúc, mang màu sắc, cá tính và góc nhìn riêng vào không gian sống.',
-    exploreArt: 'Khám phá nghệ thuật',
     storyTitle: 'Câu chuyện của chúng tôi',
     storyDescription:
       'Atelier Pascale kết nối nghệ thuật, đồ trang trí và quà tặng tinh tế, với mong muốn mang đến vẻ đẹp bền lâu cùng sự tư vấn tận tâm.',
@@ -77,7 +75,7 @@ const homepageTranslations = {
     images: {
       hero: 'Không gian Atelier Pascale với các món đồ trang trí sơn mài',
       featured: 'Món đồ trang trí nổi bật của Atelier Pascale',
-      categories: ['Bộ sưu tập đồ trang trí nhà', 'Bộ sưu tập quà tặng', 'Bộ sưu tập trang sức'],
+      categories: ['Bộ sưu tập phụ kiện trang trí', 'Bộ sưu tập quà tặng', 'Bộ sưu tập trang sức'],
       artFirst: 'Tác phẩm nghệ thuật trang trí của Atelier Pascale',
       artSecond: 'Tác phẩm nghệ thuật được trưng bày tại Atelier Pascale',
       about: 'Những người đứng sau Atelier Pascale',
@@ -88,7 +86,7 @@ const homepageTranslations = {
 const categories = [
   {
     path: 'home-decor/Pic 1.jpg',
-    href: '/products/home-decor',
+    href: '/products/home-accessories',
     className: 'md:col-span-7 md:row-span-2',
   },
   {
@@ -133,7 +131,7 @@ function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-end gap-5">
               <Link
-                href={`${prefix}/products/new-arrival`}
+                href={`${prefix}/products/new-arrivals`}
                 className="inline-flex items-center gap-3 bg-ap-paper px-6 py-4 text-sm xl:text-base font-semibold text-ap-ink transition duration-300 hover:-translate-y-px hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-paper active:translate-y-px"
               >
                 {text.viewNewArrivals}
@@ -176,7 +174,7 @@ function HomePage() {
                 {text.newArrivalsDescription}
               </p>
               <Link
-                href={`${prefix}/products/new-arrival`}
+                href={`${prefix}/products/new-arrivals`}
                 className="group mt-8 inline-flex items-center gap-3 text-base font-semibold xl:text-lg"
               >
                 {text.exploreNewArrivals}
@@ -248,17 +246,6 @@ function HomePage() {
               <p className="mt-5 text-base leading-7 text-ap-ink/70 xl:text-lg xl:leading-8">
                 {text.artDescription}
               </p>
-              <Link
-                href={`${prefix}/products/art`}
-                className="group mt-8 inline-flex items-center gap-3 text-base font-semibold xl:text-lg"
-              >
-                {text.exploreArt}
-                <ArrowRight
-                  aria-hidden="true"
-                  className="h-4 w-4 transition group-hover:translate-x-1"
-                  strokeWidth={2}
-                />
-              </Link>
             </div>
           </div>
           <div className="mx-auto max-w-[76rem]">

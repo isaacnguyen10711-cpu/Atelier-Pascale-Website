@@ -49,7 +49,7 @@ function Footer() {
 
           <div className="grid grid-cols-2 gap-8 text-sm xl:text-base md:justify-self-end md:text-right">
             <div className="flex flex-col gap-3">
-              <Link href={`${prefix}/products/new-arrival`} className={footerLinkClassName}>
+              <Link href={`${prefix}/products/new-arrivals`} className={footerLinkClassName}>
                 {text.categories}
               </Link>
               <Link href={`${prefix}/about`} className={footerLinkClassName}>

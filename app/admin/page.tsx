@@ -44,7 +44,7 @@ async function AdminPage() {
         <p className="mt-5 max-w-lg leading-7 text-ap-ink/70">
           To replace a photo, open any product page and hover over the photo you want to change.
         </p>
-        <Link href="/products/new-arrival" className="mt-6 inline-block font-semibold underline underline-offset-4">
+        <Link href="/products/home-accessories" className="mt-6 inline-block font-semibold underline underline-offset-4">
           Go to the product pages
         </Link>
 

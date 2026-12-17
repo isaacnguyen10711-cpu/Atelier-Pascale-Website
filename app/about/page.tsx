@@ -66,7 +66,7 @@ function AboutPage() {
                   : "AP's exports have grown in volume, and our work is steadily gaining recognition and prestige in fine showrooms and galleries around the world."}
               </p>
               <Link
-                href={`${prefix}/products/new-arrival`}
+                href={`${prefix}/products/new-arrivals`}
                 className="mt-8 inline-block border-b border-ap-ink pb-2 text-base font-semibold xl:text-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ap-ink"
               >
                 {isVietnamese ? 'Khám phá bộ sưu tập' : 'See the collection'}
