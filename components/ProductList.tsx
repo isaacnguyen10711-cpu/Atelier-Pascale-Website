@@ -4,14 +4,19 @@ import Reveal from './Reveal'
 
 type ProductListProps = {
   category: string // the category's slug in the db, e.g. 'home-accessories'
+  subcategory?: string // only show this subcategory, e.g. 'vases'. Leave out to show all
   language: 'en' | 'vi'
 }
 
 // Gets the products in one category from the db and shows them in a grid.
 // Any page can use it, just tell it which category and language.
-async function ProductList({ category, language }: ProductListProps) {
+async function ProductList({ category, subcategory, language }: ProductListProps) {
   const products = await prisma.product.findMany({
-    where: { category: { slug: category } },
+    where: {
+      category: { slug: category },
+      // undefined means prisma skips this check, so every subcategory shows
+      subcategory: subcategory ? { slug: subcategory } : undefined,
+    },
     orderBy: { id: 'asc' },
   })
 
@@ -39,7 +44,9 @@ async function ProductList({ category, language }: ProductListProps) {
               <div className="overflow-hidden bg-ap-beige">
                 <ProductPhoto path={firstPhoto} alt={name} className="aspect-[4/5] object-cover" />
               </div>
-              <figcaption className="mt-2 text-base font-semibold leading-6 text-ap-ink md:mt-3 xl:text-lg">{name}</figcaption>
+              <figcaption className="mt-2 text-base font-semibold leading-6 text-ap-ink md:mt-3 xl:text-lg">
+                {name}
+              </figcaption>
             </figure>
           </Reveal>
         )
