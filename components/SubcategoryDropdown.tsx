@@ -24,7 +24,7 @@ function SubcategoryDropdown({ subcategories, selected, pagePath, language }: Su
       value={selected || ''}
       // go to the same page with the picked subcategory in the url
       onChange={(event) => router.push(`${pagePath}?subcategory=${event.target.value}`, { scroll: false })}
-      className="cursor-pointer border border-ap-ink/30 bg-ap-paper px-4 py-2 text-sm font-semibold text-ap-ink xl:text-base"
+      className="cursor-pointer border border-ap-ink/30 bg-ap-paper px-4 py-2 text-sm font-semibold text-ap-ink transition hover:bg-ap-beige xl:text-base"
     >
       <option value="">{language === 'vi' ? 'Tất cả' : 'All'}</option>
 
