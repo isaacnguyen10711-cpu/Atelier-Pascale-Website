@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import jewelryHeroImage from '../../../assets/images/Background/JeweleryBackground.jpg'
 import CategoryHero from '../../../components/CategoryHero'
 import EnquiryLink from '../../../components/EnquiryLink'
-import EditablePhoto from '../../../components/EditablePhoto'
+import ProductPhoto from '../../../components/ProductPhoto'
 import Reveal from '../../../components/Reveal'
 
 const jewelryPieces = [
@@ -86,7 +86,7 @@ function JewelryPage() {
             <Reveal className="md:col-span-7">
               <figure>
                 <div className="overflow-hidden bg-ap-beige">
-                  <EditablePhoto
+                  <ProductPhoto
                     path={jewelryPieces[0].path}
                     alt={jewelryPieces[0].alt[language]}
                     className="aspect-[4/5] object-cover md:h-[32rem] xl:h-[46rem]"
@@ -99,7 +99,7 @@ function JewelryPage() {
               <Reveal>
                 <figure>
                   <div className="overflow-hidden bg-ap-beige">
-                    <EditablePhoto
+                    <ProductPhoto
                       path={jewelryPieces[1].path}
                       alt={jewelryPieces[1].alt[language]}
                       className="aspect-[4/3] object-cover md:h-[12rem] xl:h-[18rem]"
@@ -111,7 +111,7 @@ function JewelryPage() {
               <Reveal>
                 <figure>
                   <div className="overflow-hidden bg-ap-beige">
-                    <EditablePhoto
+                    <ProductPhoto
                       path={jewelryPieces[2].path}
                       alt={jewelryPieces[2].alt[language]}
                       className="aspect-[4/5] object-cover md:h-[18rem] xl:h-[26rem]"
@@ -143,7 +143,7 @@ function JewelryPage() {
             <Reveal className="md:col-span-7">
               <figure className="h-full">
                 <div className="h-full overflow-hidden bg-ap-beige">
-                  <EditablePhoto
+                  <ProductPhoto
                     path={jewelryPieces[3].path}
                     alt={jewelryPieces[3].alt[language]}
                     className="aspect-[4/5] object-contain md:h-[28rem] xl:h-[40rem]"
@@ -155,7 +155,7 @@ function JewelryPage() {
             <Reveal className="md:col-span-5">
               <figure className="h-full">
                 <div className="h-full overflow-hidden bg-ap-beige">
-                  <EditablePhoto
+                  <ProductPhoto
                     path={jewelryPieces[4].path}
                     alt={jewelryPieces[4].alt[language]}
                     className="aspect-[4/5] object-cover md:h-[28rem] xl:h-[40rem]"

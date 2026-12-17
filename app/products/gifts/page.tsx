@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import giftHeroImage from '../../../assets/images/Background/GiftBackground.jpg'
 import CategoryHero from '../../../components/CategoryHero'
 import EnquiryLink from '../../../components/EnquiryLink'
-import EditablePhoto from '../../../components/EditablePhoto'
+import ProductPhoto from '../../../components/ProductPhoto'
 import Reveal from '../../../components/Reveal'
 
 const giftPieces = [
@@ -104,7 +104,7 @@ function GiftsPage() {
                 <Reveal key={piece.name} className={staggerClassName}>
                   <figure>
                     <div className="overflow-hidden bg-ap-beige">
-                      <EditablePhoto
+                      <ProductPhoto
                         path={piece.path}
                         alt={piece.alt[language]}
                         className="aspect-[4/5] object-cover md:h-[22rem] xl:h-[30rem]"
@@ -133,7 +133,7 @@ function GiftsPage() {
             <Reveal className="md:col-span-7">
               <figure>
                 <div className="overflow-hidden bg-ap-beige">
-                  <EditablePhoto
+                  <ProductPhoto
                     path={giftPieces[3].path}
                     alt={giftPieces[3].alt[language]}
                     className="aspect-[4/5] object-cover md:aspect-auto md:h-[26rem] xl:h-[38rem]"
@@ -147,7 +147,7 @@ function GiftsPage() {
                 <Reveal key={piece.name}>
                   <figure>
                     <div className="overflow-hidden bg-ap-beige">
-                      <EditablePhoto
+                      <ProductPhoto
                         path={piece.path}
                         alt={piece.alt[language]}
                         className="aspect-[4/3] object-cover md:h-[12rem] xl:h-[18rem]"

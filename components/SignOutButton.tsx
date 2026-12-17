@@ -3,7 +3,6 @@
 import { signOut } from 'next-auth/react'
 
 // Signs out in the browser, so every page forgets the login straight away
-// (the Replace photo buttons disappear too).
 export default function SignOutButton() {
   return (
     <button

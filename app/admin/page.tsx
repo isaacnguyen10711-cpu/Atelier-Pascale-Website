@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import { auth } from '@/auth'
 import SignInButton from '@/components/SignInButton'
 import SignOutButton from '@/components/SignOutButton'
@@ -36,17 +35,11 @@ async function AdminPage() {
     )
   }
 
-  // Logged in: explain how to edit photos, and show who they are with a sign-out button
+  // Logged in: show who they are with a sign-out button
   return (
     <main className="bg-ap-paper px-5 pb-20 pt-36 text-ap-ink">
       <div className="mx-auto max-w-[76rem]">
         <h1 className="font-sans text-2xl font-normal leading-snug md:text-3xl xl:text-4xl">You're signed in</h1>
-        <p className="mt-5 max-w-lg leading-7 text-ap-ink/70">
-          To replace a photo, open any product page and hover over the photo you want to change.
-        </p>
-        <Link href="/products/home-accessories" className="mt-6 inline-block font-semibold underline underline-offset-4">
-          Go to the product pages
-        </Link>
 
         <div className="mt-12 border-t border-ap-ink/25 pt-8">
           <p>Logged in as {session.user?.email}</p>

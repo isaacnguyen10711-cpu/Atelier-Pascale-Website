@@ -85,7 +85,7 @@ After `npm run build`, run `npm start` to preview the production build at http:/
 ## Future Improvements
 
 - Upload and remove product photos from the admin page without changing code
-- Load product photos from cloud storage
+- Add, edit and delete products from the admin page (CRUD)
 - Improved search and filtering
 
 ## Author

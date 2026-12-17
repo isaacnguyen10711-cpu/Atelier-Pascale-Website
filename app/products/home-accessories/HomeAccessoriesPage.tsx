@@ -2,7 +2,7 @@ import prisma from '@/lib/prisma'
 import homeDecorHeroImage from '@/assets/images/Background/HomeDecorBackground.jpg'
 import CategoryHero from '@/components/CategoryHero'
 import EnquiryLink from '@/components/EnquiryLink'
-import EditablePhoto from '@/components/EditablePhoto'
+import ProductPhoto from '@/components/ProductPhoto'
 import Reveal from '@/components/Reveal'
 
 type HomeAccessoriesPageProps = {
@@ -10,7 +10,7 @@ type HomeAccessoriesPageProps = {
 }
 
 // Server component, so it can talk to the db directly.
-// The interactive bits (EditablePhoto, Reveal) are client components and just get props from here.
+// Reveal is a client component (it animates), it just gets props from here.
 async function HomeAccessoriesPage({ language }: HomeAccessoriesPageProps) {
   const isVietnamese = language === 'vi'
 
@@ -56,7 +56,7 @@ async function HomeAccessoriesPage({ language }: HomeAccessoriesPageProps) {
                   <Reveal key={product.id}>
                     <figure>
                       <div className="overflow-hidden bg-ap-beige">
-                        <EditablePhoto
+                        <ProductPhoto
                           path={firstPhoto}
                           alt={name}
                           className="aspect-[4/5] object-cover"

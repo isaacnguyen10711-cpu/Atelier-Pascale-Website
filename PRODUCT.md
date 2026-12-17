@@ -14,7 +14,7 @@ web
 
 All three browse the collections and then contact the business directly to ask about a piece. The site serves them in English and Vietnamese.
 
-- **Admin (Isaac)** manages product photos through the `/admin` page. Isaac's mother owns the business; for now Isaac does the uploads for her.
+- **Admin (Isaac)** signs in through the `/admin` page. Isaac's mother owns the business; for now Isaac manages the site for her. Product editing (CRUD) is planned there.
 
 ## Product Purpose
 
@@ -34,7 +34,7 @@ Atelier Pascale makes traditional Vietnamese lacquerware in its own workshop, wi
 
 - Stack: Next.js App Router, React, TypeScript, Tailwind CSS v4, Motion. Deployed on Vercel with a custom domain.
 - Admin login: Google sign-in through Auth.js v5, limited to an email allowlist. Public visitors never log in.
-- Product photos are stored in an AWS S3 bucket (`atelier-pascale-photos`), with one folder per category. A signed-in admin can replace a photo with the Replace photo button on each page. Adding and deleting photos are not built yet.
+- Product photos are stored in an AWS S3 bucket (`atelier-pascale-photos`), with one folder per category. Product info lives in a Neon Postgres database, and each product stores its photo paths. Editing products from the admin page is not built yet.
 - Open: whether customers will get accounts in the future, and whether the business owner will do uploads herself later. If she does, the admin page should be easy for a non-technical user to use.
 
 ## Brand Commitments

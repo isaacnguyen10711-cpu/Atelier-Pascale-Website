@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
-import { SessionProvider } from 'next-auth/react'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import logo from '../assets/images/logo AP.png'
 import NavBarServer from '../components/NavBarServer'
@@ -27,13 +26,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body>
-        {/* Lets client components check who is logged in with useSession() */}
-        <SessionProvider>
-          <ScrollToTop />
-          <NavBarServer />
-          {children}
-          <Footer />
-        </SessionProvider>
+        <ScrollToTop />
+        <NavBarServer />
+        {children}
+        <Footer />
       </body>
       {/* Counts visitors in Google Analytics */}
       <GoogleAnalytics gaId="G-8W5JEMKKC5" />

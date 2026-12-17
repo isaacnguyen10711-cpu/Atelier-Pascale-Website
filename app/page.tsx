@@ -6,7 +6,7 @@ import { ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 import aboutImage from '../assets/images/About/Pic 2.jpg'
 import heroImage from '../assets/images/Background/HomeBackground.jpg'
-import EditablePhoto from '../components/EditablePhoto'
+import ProductPhoto from '../components/ProductPhoto'
 import Reveal from '../components/Reveal'
 
 const homepageTranslations = {
@@ -161,7 +161,7 @@ function HomePage() {
           <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-10 xl:gap-14">
             <div className="md:col-span-6 xl:col-span-7">
               <div className="overflow-hidden bg-ap-muted">
-                <EditablePhoto
+                <ProductPhoto
                   path="home-decor/Pic 11.jpg"
                   alt={text.images.featured}
                   className="aspect-[4/5] object-cover md:aspect-[5/4]"
@@ -203,7 +203,7 @@ function HomePage() {
               <Reveal key={category.href} className={category.className}>
                 {/* The link sits on top of the photo, so the admin's Replace button isn't inside the link */}
                 <div className="group relative h-full overflow-hidden bg-ap-muted">
-                  <EditablePhoto
+                  <ProductPhoto
                     path={category.path}
                     alt={text.images.categories[index]}
                     className="h-[25rem] object-cover group-hover:scale-105 md:h-full"
@@ -251,14 +251,14 @@ function HomePage() {
           <div className="mx-auto max-w-[76rem]">
             <div className="grid gap-5 md:grid-cols-2">
               <div className="overflow-hidden bg-ap-muted">
-                <EditablePhoto
+                <ProductPhoto
                   path="art/Pic 1.jpg"
                   alt={text.images.artFirst}
                   className="aspect-[4/3] object-cover"
                 />
               </div>
               <div className="overflow-hidden bg-ap-muted">
-                <EditablePhoto
+                <ProductPhoto
                   path="art/Pic 7.jpg"
                   alt={text.images.artSecond}
                   className="aspect-[4/3] object-cover"
