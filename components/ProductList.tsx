@@ -24,7 +24,8 @@ async function ProductList({ category, language }: ProductListProps) {
   }
 
   return (
-    <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+    // 2 per row on phones, 4 per row from md up
+    <div className="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4 md:gap-x-6 md:gap-y-10 xl:gap-x-8 xl:gap-y-12">
       {products.map((product) => {
         const name = language === 'vi' ? product.nameVi : product.nameEn
         const firstPhoto = product.photoPaths[0]
@@ -38,7 +39,7 @@ async function ProductList({ category, language }: ProductListProps) {
               <div className="overflow-hidden bg-ap-beige">
                 <ProductPhoto path={firstPhoto} alt={name} className="aspect-[4/5] object-cover" />
               </div>
-              <figcaption className="mt-3 text-base text-ap-ink/80">{name}</figcaption>
+              <figcaption className="mt-2 text-base font-semibold leading-6 text-ap-ink md:mt-3 xl:text-lg">{name}</figcaption>
             </figure>
           </Reveal>
         )
