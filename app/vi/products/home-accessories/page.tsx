@@ -40,7 +40,7 @@ export default async function Page({ searchParams }: PageProps) {
         image={homeDecorHeroImage}
       />
 
-      <section className="bg-ap-paper px-5 py-20 text-ap-ink md:px-8 md:py-28 xl:px-12">
+      <section className="bg-ap-paper px-5 pb-20 pt-8 text-ap-ink md:px-8 md:pb-28 md:pt-10 xl:px-12 xl:pt-12">
         <div className="mx-auto max-w-[76rem]">
           <SubcategoryFilter category="home-accessories" selected={pickedSubcategory} language="vi" />
           <ProductList category="home-accessories" subcategory={pickedSubcategory} language="vi" />
