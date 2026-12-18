@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import logo from '../assets/images/logo AP.png'
-import NavBarServer from '../components/NavBarServer'
-import Footer from '../components/Footer'
-import ScrollToTop from '../components/ScrollToTop'
+import NavBarServer from '@/components/layout/NavBarServer'
+import Footer from '@/components/layout/Footer'
+import ScrollToTop from '@/components/layout/ScrollToTop'
 import './globals.css'
 
 export const metadata: Metadata = {

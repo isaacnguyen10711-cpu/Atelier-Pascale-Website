@@ -6,8 +6,8 @@ import { ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 import aboutImage from '../assets/images/About/Pic 2.jpg'
 import heroImage from '../assets/images/Background/HomeBackground.jpg'
-import ProductPhoto from '../components/ProductPhoto'
-import Reveal from '../components/Reveal'
+import ProductPhoto from '@/components/products/ProductPhoto'
+import Reveal from '@/components/ui/Reveal'
 
 const homepageTranslations = {
   en: {

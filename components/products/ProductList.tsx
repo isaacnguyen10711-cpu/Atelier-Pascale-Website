@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import prisma from '@/lib/prisma'
 import ProductPhoto from './ProductPhoto'
-import Reveal from './Reveal'
+import Reveal from '@/components/ui/Reveal'
 
 type ProductListProps = {
   category: string // the category's slug in the db, e.g. 'home-accessories'

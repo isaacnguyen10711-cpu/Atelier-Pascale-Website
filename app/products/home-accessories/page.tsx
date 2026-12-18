@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import homeDecorHeroImage from '@/assets/images/Background/HomeDecorBackground.jpg'
-import CategoryHero from '@/components/CategoryHero'
-import EnquiryLink from '@/components/EnquiryLink'
-import ProductList from '@/components/ProductList'
-import SubcategoryFilter from '@/components/SubcategoryFilter'
+import CategoryHero from '@/components/products/CategoryHero'
+import EnquiryLink from '@/components/products/EnquiryLink'
+import ProductList from '@/components/products/ProductList'
+import SubcategoryFilter from '@/components/products/SubcategoryFilter'
 
 // fetch fresh from the db on every visit, so new products show up straight away
 export const dynamic = 'force-dynamic'

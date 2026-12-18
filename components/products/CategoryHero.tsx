@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import type { StaticImageData } from 'next/image'
-import Reveal from './Reveal'
+import Reveal from '@/components/ui/Reveal'
 
 type CategoryHeroProps = {
   title: string

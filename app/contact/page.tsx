@@ -2,7 +2,7 @@
 
 import { usePathname } from 'next/navigation'
 import { ArrowUpRight } from 'lucide-react'
-import Reveal from '../../components/Reveal'
+import Reveal from '@/components/ui/Reveal'
 
 const emailAddress = 'Ngohaap@gmail.com'
 

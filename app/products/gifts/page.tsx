@@ -2,10 +2,10 @@
 
 import { usePathname } from 'next/navigation'
 import giftHeroImage from '../../../assets/images/Background/GiftBackground.jpg'
-import CategoryHero from '../../../components/CategoryHero'
-import EnquiryLink from '../../../components/EnquiryLink'
-import ProductPhoto from '../../../components/ProductPhoto'
-import Reveal from '../../../components/Reveal'
+import CategoryHero from '@/components/products/CategoryHero'
+import EnquiryLink from '@/components/products/EnquiryLink'
+import ProductPhoto from '@/components/products/ProductPhoto'
+import Reveal from '@/components/ui/Reveal'
 
 const giftPieces = [
   {

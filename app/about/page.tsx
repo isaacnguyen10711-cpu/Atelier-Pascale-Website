@@ -8,7 +8,7 @@ import aboutSecondImage from '../../assets/images/About/Pic 4.jpg'
 import aboutThirdImage from '../../assets/images/About/Pic 9.jpg'
 import aboutFourthImage from '../../assets/images/About/Pic 6.jpg'
 import heroImage from '../../assets/images/Background/About Background.jpg'
-import Reveal from '../../components/Reveal'
+import Reveal from '@/components/ui/Reveal'
 
 function AboutPage() {
   const pathname = usePathname()

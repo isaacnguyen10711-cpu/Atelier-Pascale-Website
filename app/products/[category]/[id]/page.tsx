@@ -1,4 +1,4 @@
-import ProductDetails from '@/components/ProductDetails'
+import ProductDetails from '@/components/products/ProductDetails'
 
 type PageProps = {
   params: Promise<{ id: string }>

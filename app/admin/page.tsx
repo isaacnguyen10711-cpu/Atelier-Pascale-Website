@@ -1,6 +1,6 @@
 import { auth } from '@/auth'
-import SignInButton from '@/components/SignInButton'
-import SignOutButton from '@/components/SignOutButton'
+import SignInButton from '@/components/auth/SignInButton'
+import SignOutButton from '@/components/auth/SignOutButton'
 
 async function AdminPage() {
   const session = await auth()
