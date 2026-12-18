@@ -148,7 +148,7 @@ function HomePage() {
         </Reveal>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
+      <section className="bg-ap-paper px-5 pb-20 text-ap-ink md:px-8 md:pb-28 xl:px-12">
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-10 xl:gap-14">
             <div className="md:col-span-6 xl:col-span-7">
