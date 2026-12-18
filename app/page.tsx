@@ -77,7 +77,7 @@ const homepageTranslations = {
 
 const categories = [
   {
-    path: 'home-decor/Pic 1.jpg',
+    path: 'Home Accessories/Home Accessories 16.jpg',
     href: '/products/home-accessories',
     className: 'md:col-span-7 md:row-span-2',
   },
