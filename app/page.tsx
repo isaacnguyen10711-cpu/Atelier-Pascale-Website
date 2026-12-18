@@ -138,7 +138,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="bg-ap-paper px-5 py-10 text-ap-ink md:px-8 md:py-16 xl:px-12">
+      <section className="bg-ap-paper px-5 pt-10 pb-6 text-ap-ink md:px-8 md:pt-16 md:pb-10 xl:px-12">
         <Reveal>
           <div className="mx-auto max-w-[76rem]">
             <p className={`max-w-4xl text-balance ${titleClassName}`}>{text.introduction}</p>
@@ -188,7 +188,7 @@ function HomePage() {
             <h2 className={`max-w-2xl ${titleClassName}`}>{text.exploreCategories}</h2>
           </Reveal>
 
-          <div className="mt-10 grid gap-5 md:grid-cols-12 md:auto-rows-[15rem] xl:auto-rows-[19rem]">
+          <div className="mt-6 grid gap-5 md:grid-cols-12 md:auto-rows-[15rem] xl:auto-rows-[19rem]">
             {categories.map((category, index) => (
               <Reveal key={category.href} className={category.className}>
                 {/* The link sits on top of the photo, so the admin's Replace button isn't inside the link */}
@@ -228,7 +228,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-24 text-ap-ink md:px-8 md:pb-32 xl:px-12">
+      <section className="bg-ap-paper px-5 pb-20 text-ap-ink md:px-8 md:pb-28 xl:px-12">
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] overflow-hidden bg-ap-muted md:grid-cols-2">
             <Image
