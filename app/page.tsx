@@ -152,7 +152,7 @@ function HomePage() {
             <div className="md:col-span-6 xl:col-span-7">
               <div className="overflow-hidden bg-ap-muted">
                 <ProductPhoto
-                  path="home-decor/Pic 11.jpg"
+                  path="Home Accessories/Home Accessories 15.jpg"
                   alt={text.images.featured}
                   className="aspect-[4/5] object-cover md:aspect-[5/4]"
                 />
