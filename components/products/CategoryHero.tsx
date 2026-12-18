@@ -1,11 +1,11 @@
 import Image from 'next/image'
-import type { StaticImageData } from 'next/image'
 import Reveal from '@/components/ui/Reveal'
+import { photoUrl } from '@/app/photoUrl'
 
 type CategoryHeroProps = {
   title: string
   description: string
-  image: StaticImageData
+  imagePath: string // where the photo lives in S3, e.g. 'Background/GiftBackground.jpg'
   imageAlt?: string
   imagePosition?: string
 }
@@ -13,7 +13,7 @@ type CategoryHeroProps = {
 function CategoryHero({
   title,
   description,
-  image,
+  imagePath,
   imageAlt,
   imagePosition = 'object-center',
 }: CategoryHeroProps) {
@@ -22,7 +22,7 @@ function CategoryHero({
       <Image
         fill
         preload
-        src={image}
+        src={photoUrl(imagePath)}
         alt={imageAlt ?? `${title} collection at Atelier Pascale`}
         fetchPriority="high"
         className={`absolute inset-0 h-full w-full object-cover ${imagePosition}`}

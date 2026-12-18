@@ -3,12 +3,15 @@
 import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
-import aboutFirstImage from '../../assets/images/About/Pic 7.jpg'
-import aboutSecondImage from '../../assets/images/About/Pic 4.jpg'
-import aboutThirdImage from '../../assets/images/About/Pic 9.jpg'
-import aboutFourthImage from '../../assets/images/About/Pic 6.jpg'
-import heroImage from '../../assets/images/Background/About Background.jpg'
 import Reveal from '@/components/ui/Reveal'
+import { photoUrl } from '@/app/photoUrl'
+
+// all these photos live in the S3 bucket now
+const heroImage = photoUrl('Background/About Background.jpg')
+const aboutFirstImage = photoUrl('About/Pic 7.jpg')
+const aboutSecondImage = photoUrl('About/Pic 4.jpg')
+const aboutThirdImage = photoUrl('About/Pic 9.jpg')
+const aboutFourthImage = photoUrl('About/Pic 6.jpg')
 
 function AboutPage() {
   const pathname = usePathname()
@@ -81,6 +84,8 @@ function AboutPage() {
                     : 'Two artisans sanding a lacquer panel by hand in the workshop'
                 }
                 loading="lazy"
+                width={1200}
+                height={1500}
                 className="aspect-[4/3] w-full object-cover md:aspect-[4/5] xl:aspect-[4/3]"
               />
             </Reveal>
@@ -96,6 +101,8 @@ function AboutPage() {
                     : 'A maker working on a cabinet by hand'
                 }
                 loading="lazy"
+                width={1200}
+                height={1500}
                 className="aspect-[4/5] w-full object-cover"
               />
             </Reveal>
@@ -170,6 +177,8 @@ function AboutPage() {
                     : 'Artisans sanding lacquer boxes together at the workshop'
                 }
                 loading="lazy"
+                width={1200}
+                height={1500}
                 className="aspect-[4/5] w-full object-cover md:aspect-[7/8]"
               />
             </Reveal>
@@ -186,6 +195,8 @@ function AboutPage() {
                     : 'The Atelier Pascale team sharing a meal together'
                 }
                 loading="lazy"
+                width={1200}
+                height={1500}
                 className="aspect-[14/15] w-full object-cover"
               />
             </Reveal>

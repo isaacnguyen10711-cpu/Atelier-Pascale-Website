@@ -4,10 +4,12 @@ import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { ArrowRight } from 'lucide-react'
 import Link from 'next/link'
-import aboutImage from '../assets/images/About/Pic 2.jpg'
-import heroImage from '../assets/images/Background/HomeBackground.jpg'
 import ProductPhoto from '@/components/products/ProductPhoto'
 import Reveal from '@/components/ui/Reveal'
+import { photoUrl } from '@/app/photoUrl'
+
+const heroImage = photoUrl('Background/HomeBackground.jpg')
+const aboutImage = photoUrl('About/Pic 2.jpg')
 
 const homepageTranslations = {
   en: {
@@ -234,6 +236,8 @@ function HomePage() {
             <Image
               src={aboutImage}
               alt={text.images.about}
+              width={1200}
+              height={1500}
               className="h-full min-h-[28rem] w-full object-cover order-1"
             />
             <div className="flex items-center px-7 py-14 md:px-10 md:order-2 xl:px-20">

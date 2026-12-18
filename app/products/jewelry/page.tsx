@@ -1,7 +1,6 @@
 'use client'
 
 import { usePathname } from 'next/navigation'
-import jewelryHeroImage from '../../../assets/images/Background/JeweleryBackground.jpg'
 import CategoryHero from '@/components/products/CategoryHero'
 import EnquiryLink from '@/components/products/EnquiryLink'
 import ProductPhoto from '@/components/products/ProductPhoto'
@@ -64,7 +63,7 @@ function JewelryPage() {
             ? 'Những điểm nhấn tinh tế và chi tiết giàu cá tính để đồng hành cùng bạn mỗi ngày và lưu giữ cảm xúc.'
             : 'Delicate pieces with expressive details, for wearing every day and keeping for years.'
         }
-        image={jewelryHeroImage}
+        imagePath="Background/JeweleryBackground.jpg"
       />
 
       <section className="bg-ap-paper px-5 py-20 text-ap-ink md:px-8 md:py-28 xl:px-12">

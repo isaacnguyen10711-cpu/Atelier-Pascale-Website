@@ -1,7 +1,6 @@
 'use client'
 
 import { usePathname } from 'next/navigation'
-import giftHeroImage from '../../../assets/images/Background/GiftBackground.jpg'
 import CategoryHero from '@/components/products/CategoryHero'
 import EnquiryLink from '@/components/products/EnquiryLink'
 import ProductPhoto from '@/components/products/ProductPhoto'
@@ -77,7 +76,7 @@ function GiftsPage() {
             ? 'Những món quà tinh tế dành cho khoảnh khắc riêng, dịp kỷ niệm và những kỷ vật ý nghĩa.'
             : 'Gifts for personal moments and small celebrations, and keepsakes worth holding on to.'
         }
-        image={giftHeroImage}
+        imagePath="Background/GiftBackground.jpg"
         imagePosition="object-[center_70%]"
       />
 

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import homeDecorHeroImage from '@/assets/images/Background/HomeDecorBackground.jpg'
 import CategoryHero from '@/components/products/CategoryHero'
 import EnquiryLink from '@/components/products/EnquiryLink'
 import ProductList from '@/components/products/ProductList'
@@ -32,7 +31,7 @@ export default async function Page({ searchParams }: PageProps) {
         imageAlt="Home accessories at Atelier Pascale"
         title="Home Accessories"
         description="Small pieces that bring colour and character into the home."
-        image={homeDecorHeroImage}
+        imagePath="Background/HomeDecorBackground.jpg"
       />
 
       <section className="bg-ap-paper px-5 pb-20 pt-8 text-ap-ink md:px-8 md:pb-28 md:pt-10 xl:px-12 xl:pt-12">
