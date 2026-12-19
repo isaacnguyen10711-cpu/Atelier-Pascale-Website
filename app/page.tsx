@@ -10,6 +10,7 @@ import { photoUrl } from '@/app/photoUrl'
 
 const heroImage = photoUrl('Background/HomeBackground.jpg')
 const aboutImage = photoUrl('About/Pic 2.jpg')
+const bannerImage = photoUrl('Home Accessories/Home Accessories 25.jpg')
 
 const homepageTranslations = {
   en: {
@@ -39,6 +40,7 @@ const homepageTranslations = {
       hero: 'Atelier Pascale home interior with decorative lacquerware',
       featured: 'A featured decorative piece from Atelier Pascale',
       categories: ['Home Accessories collection', 'Gifts collection', 'Jewelry collection'],
+      banner: 'A silver lacquer box painted with pink and blue flowers',
       about: 'The people behind Atelier Pascale',
     },
   },
@@ -70,6 +72,7 @@ const homepageTranslations = {
       hero: 'Không gian Atelier Pascale với các món đồ trang trí sơn mài',
       featured: 'Món đồ trang trí nổi bật của Atelier Pascale',
       categories: ['Bộ sưu tập phụ kiện trang trí', 'Bộ sưu tập quà tặng', 'Bộ sưu tập trang sức'],
+      banner: 'Hộp sơn mài dát bạc vẽ hoa hồng và xanh',
       about: 'Những người đứng sau Atelier Pascale',
     },
   },
@@ -228,6 +231,19 @@ function HomePage() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* full width photo, no side padding so it goes edge to edge */}
+      <section className="bg-ap-paper pb-20 md:pb-28">
+        <Reveal>
+          <Image
+            src={bannerImage}
+            alt={text.images.banner}
+            width={1448}
+            height={1086}
+            className="min-h-[100dvh] w-full object-cover"
+          />
+        </Reveal>
       </section>
 
       <section className="bg-ap-paper px-5 pb-20 text-ap-ink md:px-8 md:pb-28 xl:px-12">
