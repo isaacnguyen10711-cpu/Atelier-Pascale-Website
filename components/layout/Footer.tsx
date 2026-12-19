@@ -38,12 +38,7 @@ function Footer() {
       <div className="mx-auto max-w-[76rem]">
         <div className="grid gap-12 md:grid-cols-[7fr_5fr] md:items-end">
           <div>
-            <Link
-              href={language === 'vi' ? '/vi/' : '/'}
-              className="font-display text-4xl tracking-wide md:text-5xl"
-            >
-              Atelier Pascale
-            </Link>
+            <p className="font-display text-4xl tracking-wide md:text-5xl">Atelier Pascale</p>
             <p className="mt-4 max-w-md text-sm xl:text-base leading-6 text-ap-ink/65">{text.location}</p>
           </div>
 
