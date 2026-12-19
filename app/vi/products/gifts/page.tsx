@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Quà tặng | Atelier Pascale' },
+  title: 'Quà tặng',
   description:
     'Những món quà tinh tế dành cho khoảnh khắc riêng, dịp kỷ niệm và những kỷ vật ý nghĩa.',
   alternates: { languages: { en: '/products/gifts/', vi: '/vi/products/gifts/' } },

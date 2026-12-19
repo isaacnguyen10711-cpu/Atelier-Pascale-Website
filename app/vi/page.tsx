@@ -5,7 +5,6 @@ const description =
   'Nghệ thuật, đồ trang trí và quà tặng được chọn lọc để mang nét đẹp riêng vào không gian sống.'
 
 export const metadata: Metadata = {
-  title: 'Atelier Pascale',
   description,
   alternates: { languages: { en: '/', vi: '/vi/' } },
   openGraph: {

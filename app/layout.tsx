@@ -10,7 +10,7 @@ import './globals.css'
 export const metadata: Metadata = {
   title: {
     default: 'Atelier Pascale',
-    template: 'Atelier Pascale',
+    template: '%s | Atelier Pascale',
   },
   description: 'Art, home decor, gifts and jewelry, chosen with care by Atelier Pascale.',
   icons: { icon: { url: logo.src, type: 'image/png' } },

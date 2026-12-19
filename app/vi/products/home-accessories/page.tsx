@@ -8,7 +8,7 @@ import SubcategoryFilter from '@/components/products/SubcategoryFilter'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Phụ kiện trang trí | Atelier Pascale' },
+  title: 'Phụ kiện trang trí',
   description: 'Những món đồ nhỏ mang thêm màu sắc và cá tính cho không gian sống.',
   alternates: {
     languages: { en: '/products/home-accessories/', vi: '/vi/products/home-accessories/' },

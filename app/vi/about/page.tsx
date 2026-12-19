@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Giới thiệu | Atelier Pascale' },
+  title: 'Giới thiệu',
   description: 'Tìm hiểu tinh hoa thủ công tại Atelier Pascale.',
   alternates: { languages: { en: '/about/', vi: '/vi/about/' } },
   openGraph: {

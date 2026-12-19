@@ -7,7 +7,7 @@ import NewestProducts from '@/components/products/NewestProducts'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: { absolute: 'Mẫu mới | Atelier Pascale' },
+  title: 'Mẫu mới',
   description: 'Những mẫu mới được chọn lọc qua chất liệu, đường nét và cảm xúc mà chúng mang đến cho không gian.',
   alternates: {
     languages: { en: '/products/new-arrivals/', vi: '/vi/products/new-arrivals/' },
