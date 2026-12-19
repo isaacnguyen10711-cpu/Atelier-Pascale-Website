@@ -143,7 +143,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="bg-ap-paper px-5 py-14 text-ap-ink md:px-8 md:py-20 xl:px-12">
+      <section className="bg-ap-paper px-5 py-16 text-ap-ink md:px-8 md:py-24 xl:px-12">
         <Reveal>
           <div className="mx-auto max-w-[76rem]">
             <p className={`max-w-4xl text-balance ${titleClassName}`}>{text.introduction}</p>
@@ -151,7 +151,7 @@ function HomePage() {
         </Reveal>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-14 text-ap-ink md:px-8 md:pb-20 xl:px-12">
+      <section className="bg-ap-paper px-5 pb-16 text-ap-ink md:px-8 md:pb-24 xl:px-12">
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-10 xl:gap-14">
             <div className="md:col-span-6 xl:col-span-7">
@@ -186,7 +186,7 @@ function HomePage() {
 
       <section
         id="categories"
-        className="bg-ap-paper px-5 pb-14 text-ap-ink md:px-8 md:pb-20 xl:px-12"
+        className="bg-ap-paper px-5 pb-16 text-ap-ink md:px-8 md:pb-24 xl:px-12"
       >
         <div className="mx-auto max-w-[76rem]">
           <Reveal>
@@ -234,7 +234,7 @@ function HomePage() {
       </section>
 
       {/* full width photo, no side padding so it goes edge to edge */}
-      <section className="bg-ap-paper pb-14 md:pb-20">
+      <section className="bg-ap-paper pb-16 md:pb-24">
         <Reveal>
           <Image
             src={bannerImage}
@@ -246,7 +246,7 @@ function HomePage() {
         </Reveal>
       </section>
 
-      <section className="bg-ap-paper px-5 pb-14 text-ap-ink md:px-8 md:pb-20 xl:px-12">
+      <section className="bg-ap-paper px-5 pb-16 text-ap-ink md:px-8 md:pb-24 xl:px-12">
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] overflow-hidden md:grid-cols-2">
             <Image
