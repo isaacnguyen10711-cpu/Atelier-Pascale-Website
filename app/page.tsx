@@ -205,7 +205,7 @@ function HomePage() {
                   />
                   <Link
                     href={`${prefix}${category.href}`}
-                    className="absolute inset-0 block focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-ap-accent"
+                    className="absolute inset-0 block focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-ap-paper"
                   >
                     <div className="absolute inset-0 bg-ap-ink/45" />
                     <div className="absolute bottom-0 p-6 text-ap-paper md:p-8">
