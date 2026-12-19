@@ -196,7 +196,7 @@ function HomePage() {
           <div className="mt-6 grid gap-5 md:grid-cols-12 md:auto-rows-[15rem] xl:auto-rows-[19rem]">
             {categories.map((category, index) => (
               <Reveal key={category.href} className={category.className}>
-                {/* The link sits on top of the photo, so the admin's Replace button isn't inside the link */}
+                {/* the link covers the whole card, so you can click anywhere on it */}
                 <div className="group relative h-full overflow-hidden bg-ap-beige">
                   <ProductPhoto
                     path={category.path}
