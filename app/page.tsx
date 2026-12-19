@@ -152,7 +152,7 @@ function HomePage() {
         <Reveal>
           <div className="mx-auto grid max-w-[76rem] gap-8 md:grid-cols-12 md:items-center md:gap-10 xl:gap-14">
             <div className="md:col-span-6 xl:col-span-7">
-              <div className="overflow-hidden bg-ap-muted">
+              <div className="overflow-hidden bg-ap-beige">
                 <ProductPhoto
                   path="Home Accessories/Home Accessories 15.jpg"
                   alt={text.images.featured}
@@ -194,7 +194,7 @@ function HomePage() {
             {categories.map((category, index) => (
               <Reveal key={category.href} className={category.className}>
                 {/* The link sits on top of the photo, so the admin's Replace button isn't inside the link */}
-                <div className="group relative h-full overflow-hidden bg-ap-muted">
+                <div className="group relative h-full overflow-hidden bg-ap-beige">
                   <ProductPhoto
                     path={category.path}
                     alt={text.images.categories[index]}
@@ -232,7 +232,7 @@ function HomePage() {
 
       <section className="bg-ap-paper px-5 pb-20 text-ap-ink md:px-8 md:pb-28 xl:px-12">
         <Reveal>
-          <div className="mx-auto grid max-w-[76rem] overflow-hidden bg-ap-muted md:grid-cols-2">
+          <div className="mx-auto grid max-w-[76rem] overflow-hidden md:grid-cols-2">
             <Image
               src={aboutImage}
               alt={text.images.about}
