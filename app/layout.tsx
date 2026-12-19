@@ -7,16 +7,20 @@ import Footer from '@/components/layout/Footer'
 import ScrollToTop from '@/components/layout/ScrollToTop'
 import './globals.css'
 
+// shows under the link on Google and when the site is shared on Facebook
+const description =
+  'Vietnamese lacquerware, home accessories, gifts and jewelry from Hanoi, chosen to give everyday spaces character that lasts.'
+
 export const metadata: Metadata = {
   title: {
     default: 'Atelier Pascale',
     template: '%s | Atelier Pascale',
   },
-  description: 'Art, home decor, gifts and jewelry, chosen with care by Atelier Pascale.',
+  description,
   icons: { icon: { url: logo.src, type: 'image/png' } },
   openGraph: {
     title: 'Atelier Pascale',
-    description: 'Art, objects and gifts chosen to give everyday spaces character that lasts.',
+    description,
   },
 }
 
